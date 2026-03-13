@@ -5,12 +5,12 @@
 ### Namen
 | Name | Link |
 | --- | --- |
-| FamilySearch | https://www.familysearch.org/, https://developers.familysearch.org/ |
-| Ancestry | https://www.ancestry.com/ |
-| Forebears | https://forebears.io/ |
+| FamilySearch | https://www.familysearch.org, https://developers.familysearch.org |
+| Ancestry | https://www.ancestry.com |
+| Forebears | https://forebears.io |
 | Webmii | https://webmii.com |
-| NAMINT | https://seintpl.github.io/NAMINT/ |
-| IDCrawl | https://www.idcrawl.com/ |
+| NAMINT | https://seintpl.github.io/NAMINT |
+| IDCrawl | https://www.idcrawl.com |
 | IntelTechniques | https://inteltechniques.com/tools/Name.html |
 | Intelligence X | https://intelx.io/tools?tab=person |
 
@@ -20,4 +20,6 @@
 | Name | Link |
 | --- | --- |
 | PimEyes | https://pimeyes.com |
-| FaceCheck.ID | https://facecheck.id/de |
+| FaceCheck.ID | https://facecheck.id |
+| FaceSeek | https://www.faceseek.online |
+| Search4faces | https://search4faces.com |
