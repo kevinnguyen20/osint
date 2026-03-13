@@ -9,3 +9,4 @@
 | Webmii | https://webmii.com |
 | NAMINT | https://seintpl.github.io/NAMINT/ |
 | IDCrawl | https://www.idcrawl.com/ |
+| IntelTechniques | https://inteltechniques.com/tools/Name.html |
