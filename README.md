@@ -63,3 +63,4 @@
 | Email Hippo | https://tools.emailhippo.com |
 | NeverBounce | https://www.neverbounce.com |
 | ZeroBounce | https://www.zerobounce.net |
+| Email Format | https://www.email-format.com/ |
