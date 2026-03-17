@@ -24,3 +24,4 @@
 | FaceSeek | https://www.faceseek.online |
 | Search4faces | https://search4faces.com |
 | Face API | https://azure.microsoft.com/en-us/pricing/details/cognitive-services/face-api/ |
+| Face++ | https://www.faceplusplus.com/ |
