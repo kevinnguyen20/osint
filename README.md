@@ -23,11 +23,17 @@
 | FaceCheck.ID | https://facecheck.id |
 | FaceSeek | https://www.faceseek.online |
 | Search4faces | https://search4faces.com |
-| Face API | https://azure.microsoft.com/en-us/pricing/details/cognitive-services/face-api/ |
-| Face++ | https://www.faceplusplus.com/ |
+| Face API | https://azure.microsoft.com/en-us/pricing/details/cognitive-services/face-api |
+| Face++ | https://www.faceplusplus.com |
 
 ### Foto-Management
 
 | Name | Link |
 | --- | --- |
 | digiKam | https://digikam.org |
+
+## Telefonnummer
+
+| Name | Link |
+| --- | --- |
+| DasTelefonbuch | https://www.dastelefonbuch.de |
