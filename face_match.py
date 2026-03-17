@@ -1,6 +1,13 @@
 # pip install --upgrade pip setuptools wheel
 # pip install face-recognition opencv-python numpy
 
+# Alternative: https://github.com/GONZOsint/deepfaceui.git
+# pip install flask opencv-python numpy requests deepface werkzeug
+# Open the browser: http://127.0.0.1:5000
+
+# Another alternative: Tsurigi Linux
+# Website: https://tsurigi-linux.org
+
 import face_recognition
 import os
 import numpy as np
