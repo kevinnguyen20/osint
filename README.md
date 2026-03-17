@@ -34,9 +34,17 @@
 
 ## Telefonnummer
 
+### Telefonbücher
+
 | Name | Link |
 | --- | --- |
 | DasTelefonbuch | https://www.dastelefonbuch.de |
 | Das Örtliche | https://www.dasoertliche.de |
 | search.ch | https://search.ch/tel |
 | Herold-Personensuche | https://www.herold.at/telefonbuch |
+
+### Rufnummberabfrage
+
+| Name | Link |
+| --- | --- |
+| Sync.me | https://sync.me |
