@@ -62,3 +62,4 @@
 | Mailmeteor | https://mailmeteor.com/email-checker |
 | Email Hippo | https://tools.emailhippo.com |
 | NeverBounce | https://www.neverbounce.com |
+| ZeroBounce | https://www.zerobounce.net |
