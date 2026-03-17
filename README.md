@@ -2,9 +2,9 @@
 
 ## Personen
 
-### Namen
 | Name | Link |
 | --- | --- |
+| **Namen** | |
 | FamilySearch | https://www.familysearch.org, https://developers.familysearch.org |
 | Ancestry | https://www.ancestry.com |
 | Forebears | https://forebears.io |
@@ -13,40 +13,29 @@
 | IDCrawl | https://www.idcrawl.com |
 | IntelTechniques | https://inteltechniques.com/tools/Name.html |
 | Intelligence X | https://intelx.io/tools?tab=person |
-
-
-### Biometrie
-
-| Name | Link |
-| --- | --- |
+| | |
+| **Biometrie** | |
 | PimEyes | https://pimeyes.com |
 | FaceCheck.ID | https://facecheck.id |
 | FaceSeek | https://www.faceseek.online |
 | Search4faces | https://search4faces.com |
 | Face API | https://azure.microsoft.com/en-us/pricing/details/cognitive-services/face-api |
 | Face++ | https://www.faceplusplus.com |
-
-### Foto-Management
-
-| Name | Link |
-| --- | --- |
+| | |
+| **Foto-Management** | |
 | digiKam | https://digikam.org |
 
 ## Telefonnummer
 
-### Telefonbücher
-
 | Name | Link |
 | --- | --- |
+| **Telefonbücher** | |
 | DasTelefonbuch | https://www.dastelefonbuch.de |
 | Das Örtliche | https://www.dasoertliche.de |
 | search.ch | https://search.ch/tel |
 | Herold-Personensuche | https://www.herold.at/telefonbuch |
-
-### Rufnummberabfrage
-
-| Name | Link |
-| --- | --- |
+| | |
+| **Rufnummerabfrage** | |
 | Sync.me | https://sync.me |
 | TrueCaller | https://www.truecaller.com |
 | Numberbox | https://numberbox.app |
