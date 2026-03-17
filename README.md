@@ -37,3 +37,5 @@
 | Name | Link |
 | --- | --- |
 | DasTelefonbuch | https://www.dastelefonbuch.de |
+| Das Örtliche | https://www.dasoertliche.de |
+| search.ch | https://search.ch/tel |
