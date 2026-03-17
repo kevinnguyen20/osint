@@ -44,6 +44,7 @@ for test_image in os.listdir(UNKNOWN_PATH):
     print(f"[-] Cannot open file {img_path}: {e}") 
     continue
 
+  # Return list of face encodings found in the image
   encodings = face_recognition.face_encodings(img)
   if len(encodings) == 0:
     continue
