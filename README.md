@@ -47,6 +47,7 @@
 
 | Name | Link |
 | --- | --- |
+| **Email-Adresse** | |
 | EXPERTE.de | https://www.experte.de/email-finder, https://www.experte.de/email-pruefen |
 | Mailmeteor | https://mailmeteor.com/email-checker |
 | Email Hippo | https://tools.emailhippo.com |
@@ -56,3 +57,10 @@
 | GHunt | https://github.com/mxrch/GHunt |
 | Epieos | https://epieos.com |
 | Protonmail | https://api.protonmail.ch/pks/lookup?op=index&search=<email_address> |
+
+## Leaks
+
+| Name | Link |
+| --- | --- |
+| **Leaks** | |
+| LeakedPa****rd | https://leakedpassword.com |
