@@ -50,3 +50,6 @@
 | Sync.me | https://sync.me |
 | TrueCaller | https://www.truecaller.com |
 | Numberbox | https://numberbox.app |
+| Tellows | https://www.tellows.de |
+| Clever Dialer | https://www.cleverdialer.de |
+| Epieos | https://epieos.com |
