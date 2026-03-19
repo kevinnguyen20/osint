@@ -79,3 +79,4 @@
 | DuckDuckGo Maps | https://duckduckgo.com/?t=h_&iaxm=maps&q=<keyword\>
 | Wikimapia | https://wikimapia.org |
 | OpenStreetMap | https://www.openstreetmap.org |
+| MetaGer Maps | https://maps.metager.de |
