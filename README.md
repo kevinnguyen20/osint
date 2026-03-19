@@ -25,7 +25,7 @@
 | **Foto-Management** | |
 | digiKam | https://digikam.org |
 
-## Telefonnummer
+### Telefonnummer
 
 | Name | Link |
 | --- | --- |
@@ -43,7 +43,7 @@
 | Clever Dialer | https://www.cleverdialer.de |
 | Epieos | https://epieos.com |
 
-## Email-Adresse
+### Email-Adresse
 
 | Name | Link |
 | --- | --- |
@@ -58,7 +58,7 @@
 | Epieos | https://epieos.com |
 | Protonmail | https://api.protonmail.ch/pks/lookup?op=index&search=<email_address> |
 
-## Leaks
+### Leaks
 
 | Name | Link |
 | --- | --- |
