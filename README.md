@@ -74,3 +74,6 @@
 | **Kartendienste** | |
 | what3words | https://what3words.com |
 | Google Maps | https://www.google.com/maps |
+| Bing Maps | https://www.bing.com/maps |
+| Yandex Maps | https://yandex.com/maps |
+
