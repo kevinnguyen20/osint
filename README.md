@@ -81,4 +81,4 @@
 | OpenStreetMap (OSM) | https://www.openstreetmap.org |
 | MetaGer Maps | https://maps.metager.de | Basiert auf OSM |
 | **Open Infrastructure Map** |
-| Open Infrastructure Map | https://openinframap.org |
+| Open Infrastructure Map | https://openinframap.org | Basiert auf OSM |
