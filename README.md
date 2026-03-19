@@ -2,10 +2,10 @@
 
 ## Personen
 
-| Name | Link |
-| --- | --- |
+| Name | Link | Bermerkung |
+| --- | --- | --- |
 | **Namen** | |
-| FamilySearch | https://www.familysearch.org, https://developers.familysearch.org |
+| FamilySearch | https://www.familysearch.org | API zu finden unter: https://developers.familysearch.org |
 | Ancestry | https://www.ancestry.com |
 | Forebears | https://forebears.io |
 | Webmii | https://webmii.com |
@@ -19,7 +19,7 @@
 | FaceCheck.ID | https://facecheck.id |
 | FaceSeek | https://www.faceseek.online |
 | Search4faces | https://search4faces.com |
-| Face API | https://azure.microsoft.com/en-us/pricing/details/cognitive-services/face-api |
+| Face API | https://azure.microsoft.com/en-us/pricing/details/cognitive-services/face-api | Kostenpflichtig |
 | Face++ | https://www.faceplusplus.com |
 | | |
 | **Foto-Management** | |
@@ -27,13 +27,13 @@
 
 ### Telefonnummer
 
-| Name | Link |
-| --- | --- |
+| Name | Link | Bermerkung |
+| --- | --- | --- |
 | **Telefonbücher** | |
 | DasTelefonbuch | https://www.dastelefonbuch.de |
 | Das Örtliche | https://www.dasoertliche.de |
-| search.ch | https://search.ch/tel |
-| Herold-Personensuche | https://www.herold.at/telefonbuch |
+| search.ch | https://search.ch/tel | Beliebt in der Schweiz |
+| Herold-Personensuche | https://www.herold.at/telefonbuch | Beliebt in Österreich |
 | | |
 | **Rufnummerabfrage** | |
 | Sync.me | https://sync.me |
@@ -69,8 +69,8 @@
 
 ## Orten
 
-| Name | Link |
-| --- | --- |
+| Name | Link | Bemerkung |
+| --- | --- | --- |
 | **Kartendienste** | |
 | what3words | https://what3words.com |
 | Google Maps | https://www.google.com/maps |
@@ -78,5 +78,5 @@
 | Yandex Maps | https://yandex.com/maps |
 | DuckDuckGo Maps | https://duckduckgo.com/?t=h_&iaxm=maps&q=<keyword\>
 | Wikimapia | https://wikimapia.org |
-| OpenStreetMap | https://www.openstreetmap.org |
-| MetaGer Maps | https://maps.metager.de |
+| OpenStreetMap (OSM) | https://www.openstreetmap.org |
+| MetaGer Maps | https://maps.metager.de | Basiert auf OSM |
