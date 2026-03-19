@@ -82,3 +82,8 @@
 | MetaGer Maps | https://maps.metager.de | Basiert auf OSM |
 | **Open Infrastructure Map** |
 | Open Infrastructure Map | https://openinframap.org | Basiert auf OSM |
+| **Öffentliche Karten** |
+| Geoportal | https://www.geoportal.de |
+| GEOLAMD | https://geoland.at | Beliebt in Österreich |
+| basemap.at | https://basemap.at | Beliebt in Österreich |
+| Karte des Bundesamtes für Eich- und Vermessungswesen | https://maps.bev.gv.at | Beliebt in Österreich |
