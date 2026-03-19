@@ -14,7 +14,7 @@
 | NAMINT | https://seintpl.github.io/NAMINT | Permutationen von Vor-/Zwischen-/Nachnamen für die Suche von Benutzernamen und Email-Adressen |
 | IDCrawl | https://www.idcrawl.com |
 | IntelTechniques | https://inteltechniques.com/tools/Name.html | Tool-Sammlung |
-| Intelligence X | https://intelx.io/tools?tab=person | Tool-Sammlung |
+| IntelligenceX | https://intelx.io/tools?tab=person | Tool-Sammlung |
 | |
 | **Biometrie** | |
 | PimEyes | https://pimeyes.com |
