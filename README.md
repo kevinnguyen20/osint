@@ -4,12 +4,13 @@
 
 | Name | Link | Bermerkung |
 | --- | --- | --- |
-| **Namen** | |
+| **Namen** |
 | FamilySearch | https://www.familysearch.org | API zu finden unter: https://developers.familysearch.org |
 | Ancestry | https://www.ancestry.com |
-| Forebears | https://forebears.io |
-| Webmii | https://webmii.com |
-| NAMINT | https://seintpl.github.io/NAMINT |
+| Forebears | https://forebears.io | Globale Heatmap über Häufigkeit von Namen |
+| **Personensuchmaschinen** |
+| Webmii | https://webmii.com | Ergebnisse unterscheiden sich von Suche zu Suche |
+| NAMINT | https://seintpl.github.io/NAMINT | Permutation von Vor-/Zwischen-/Nachnamen mit Links |
 | IDCrawl | https://www.idcrawl.com |
 | IntelTechniques | https://inteltechniques.com/tools/Name.html |
 | Intelligence X | https://intelx.io/tools?tab=person |
