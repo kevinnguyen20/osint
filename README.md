@@ -76,4 +76,4 @@
 | Google Maps | https://www.google.com/maps |
 | Bing Maps | https://www.bing.com/maps |
 | Yandex Maps | https://yandex.com/maps |
-| DuckDuckGo Maps | https://duckduckgo.com/?t=h_&iaxm=maps&q=berlin
+| DuckDuckGo Maps | https://duckduckgo.com/?t=h_&iaxm=maps&q=<keyword>
