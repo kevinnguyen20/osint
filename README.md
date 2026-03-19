@@ -83,6 +83,7 @@
 | MetaGer Maps | https://maps.metager.de | Basiert auf OSM |
 | **Open Infrastructure Map** |
 | Open Infrastructure Map | https://openinframap.org | Basiert auf OSM |
+| |
 | **Öffentliche Karten** |
 | Geoportal | https://www.geoportal.de | Deutschland
 | GEOLAMD | https://geoland.at | Österreich |
