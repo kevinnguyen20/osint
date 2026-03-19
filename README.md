@@ -14,7 +14,7 @@
 | IDCrawl | https://www.idcrawl.com |
 | IntelTechniques | https://inteltechniques.com/tools/Name.html |
 | Intelligence X | https://intelx.io/tools?tab=person |
-| | |
+| |
 | **Biometrie** | |
 | PimEyes | https://pimeyes.com |
 | FaceCheck.ID | https://facecheck.id |
@@ -22,7 +22,7 @@
 | Search4faces | https://search4faces.com |
 | Face API | https://azure.microsoft.com/en-us/pricing/details/cognitive-services/face-api | Kostenpflichtig |
 | Face++ | https://www.faceplusplus.com |
-| | |
+| |
 | **Foto-Management** | |
 | digiKam | https://digikam.org |
 
@@ -35,7 +35,7 @@
 | Das Örtliche | https://www.dasoertliche.de |
 | search.ch | https://search.ch/tel | Schweiz |
 | Herold-Personensuche | https://www.herold.at/telefonbuch | Österreich |
-| | |
+| |
 | **Rufnummerabfrage** | |
 | Sync.me | https://sync.me |
 | TrueCaller | https://www.truecaller.com |
