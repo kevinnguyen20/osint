@@ -88,3 +88,4 @@
 | basemap.at | https://basemap.at | Beliebt in Österreich |
 | Karte des Bundesamtes für Eich- und Vermessungswesen | https://maps.bev.gv.at | Beliebt in Österreich |
 | Geoportal der Schweizer Bundesverwaltung | https://map.geo.admin.ch | Beliebt in der Schweiz |
+| INSPIRE-Geoportal | https://inspire-geoportal.ec.europa.eu | Europa |
