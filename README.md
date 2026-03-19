@@ -8,6 +8,7 @@
 | FamilySearch | https://www.familysearch.org | API zu finden unter: https://developers.familysearch.org |
 | Ancestry | https://www.ancestry.com |
 | Forebears | https://forebears.io | Globale Heatmap über Häufigkeit von Namen |
+| |
 | **Personensuchmaschinen** |
 | Webmii | https://webmii.com | Ergebnisse unterscheiden sich von Suche zu Suche |
 | NAMINT | https://seintpl.github.io/NAMINT | Permutation von Vor-/Zwischen-/Nachnamen mit Links |
