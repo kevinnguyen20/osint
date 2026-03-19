@@ -33,8 +33,8 @@
 | **Telefonbücher** | |
 | DasTelefonbuch | https://www.dastelefonbuch.de |
 | Das Örtliche | https://www.dasoertliche.de |
-| search.ch | https://search.ch/tel | Beliebt in der Schweiz |
-| Herold-Personensuche | https://www.herold.at/telefonbuch | Beliebt in Österreich |
+| search.ch | https://search.ch/tel | Schweiz |
+| Herold-Personensuche | https://www.herold.at/telefonbuch | Österreich |
 | | |
 | **Rufnummerabfrage** | |
 | Sync.me | https://sync.me |
@@ -84,9 +84,9 @@
 | **Open Infrastructure Map** |
 | Open Infrastructure Map | https://openinframap.org | Basiert auf OSM |
 | **Öffentliche Karten** |
-| Geoportal | https://www.geoportal.de |
-| GEOLAMD | https://geoland.at | Beliebt in Österreich |
-| basemap.at | https://basemap.at | Beliebt in Österreich |
-| Karte des Bundesamtes für Eich- und Vermessungswesen | https://maps.bev.gv.at | Beliebt in Österreich |
-| Geoportal der Schweizer Bundesverwaltung | https://map.geo.admin.ch | Beliebt in der Schweiz |
+| Geoportal | https://www.geoportal.de | Deutschland
+| GEOLAMD | https://geoland.at | Österreich |
+| basemap.at | https://basemap.at | Österreich |
+| Karte des Bundesamtes für Eich- und Vermessungswesen | https://maps.bev.gv.at | Österreich |
+| Geoportal der Schweizer Bundesverwaltung | https://map.geo.admin.ch | Schweiz |
 | INSPIRE-Geoportal | https://inspire-geoportal.ec.europa.eu | Europa |
