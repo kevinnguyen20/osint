@@ -78,3 +78,4 @@
 | Yandex Maps | https://yandex.com/maps |
 | DuckDuckGo Maps | https://duckduckgo.com/?t=h_&iaxm=maps&q=<keyword\>
 | Wikimapia | https://wikimapia.org |
+| OpenStreetMap | https://www.openstreetmap.org |
