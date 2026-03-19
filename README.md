@@ -66,3 +66,11 @@
 | LeakedPa****rd | https://leakedpassword.com |
 | Have I Been Pwned | https://haveibeenpwned.com |
 | BreachDirectory | https://breachdirectory.org |
+
+## Orten
+
+| Name | Link |
+| --- | --- |
+| **Kartendienste** | |
+| what3words | https://what3words.com |
+| Google Maps | https://www.google.com/maps |
