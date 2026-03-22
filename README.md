@@ -19,7 +19,7 @@
 | **Proxys** |
 | hide.me | https://hide.me/en/proxy |
 | |
-| ** Overlay-Netzwerke** |
+| **Overlay-Netzwerke** |
 | Tor | https://www.torproject.org |
 
 ## Personen
