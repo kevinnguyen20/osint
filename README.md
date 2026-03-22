@@ -5,7 +5,8 @@
 | Name | Link | Bemerkung |
 | --- | --- | --- |
 | **Betriebssysteme** |
-| Tails | https://tails.net/ |
+| Tails | https://tails.net |
+| Qubes OS | https://www.qubes-os.org |
 
 
 ## Personen
