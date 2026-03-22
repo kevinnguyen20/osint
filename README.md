@@ -13,7 +13,8 @@
 | UTM | https://mac.getutm.app | Virtualisierung mit Apple Silicon Chips |
 | Docker | https://www.docker.com |
 | Apple Container | https://github.com/apple/container |
-| Kasm Workspaces | https://kasm.com |
+| Kasm Workspaces | https://kasm.com | Cloud-Anbieter |
+| Windows 365 | https://www.windows365.com | Cloud-Anbieter |
 
 ## Personen
 
