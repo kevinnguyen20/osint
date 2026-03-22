@@ -1,5 +1,13 @@
 # osint
 
+## Einrichten
+
+| Name | Link | Bemerkung |
+| --- | --- | --- |
+| **Betriebssysteme** |
+| Tails | https://tails.net/ |
+
+
 ## Personen
 
 | Name | Link | Bermerkung |
