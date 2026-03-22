@@ -7,6 +7,9 @@
 | **Betriebssysteme** |
 | Tails | https://tails.net |
 | Qubes OS | https://www.qubes-os.org |
+| |
+| **Virtualisierung** |
+| VirtualBox | https://www.virtualbox.org |
 
 
 ## Personen
