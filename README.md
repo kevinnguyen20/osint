@@ -15,6 +15,9 @@
 | Apple Container | https://github.com/apple/container |
 | Kasm Workspaces | https://kasm.com | Cloud-Anbieter |
 | Windows 365 | https://www.windows365.com | Cloud-Anbieter |
+| |
+| **Proxys** |
+| hide.me | https://hide.me/en/proxy |
 
 ## Personen
 
