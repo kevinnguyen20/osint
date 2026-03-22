@@ -22,7 +22,7 @@
 | **Overlay-Netzwerke** |
 | Tor | https://www.torproject.org |
 | IP-Lookup (Tor-Knoten) | https://metrics.torproject.org/exonerator.html |
-| Hidden-Services (Tor) | https://ahmia.fi, https://onionengine.io |
+| Onion-Services (Tor) | https://ahmia.fi, https://onionengine.io |
 
 ## Personen
 
