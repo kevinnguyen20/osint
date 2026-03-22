@@ -21,6 +21,7 @@
 | |
 | **Overlay-Netzwerke** |
 | Tor | https://www.torproject.org |
+| IP-Lookup (Tor-Knoten) | https://metrics.torproject.org/exonerator.html |
 
 ## Personen
 
