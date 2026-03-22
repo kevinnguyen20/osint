@@ -23,6 +23,8 @@
 | Tor | https://www.torproject.org |
 | IP-Lookup (Tor-Knoten) | https://metrics.torproject.org/exonerator.html |
 | Onion-Services (Tor) | https://ahmia.fi, https://onionengine.io |
+| I2P (Invisible Internet Project) | https://i2p.net/en |
+| Hyphanet | https://www.hyphanet.org |
 
 ## Personen
 
