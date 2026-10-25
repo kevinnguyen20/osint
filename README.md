@@ -32,6 +32,8 @@
 | |
 | **In-Browser-Lösungen** |
 | Browserling | https://www.browserling.com | Virtuelle Umgebung mit unterschiedlichen Betriebssystemen und Browsern |
+| sockpuppet.io | https://www.sockpuppet.io | Kommerzielle Variante: vorkonfigurierte Identitäten, Standorten und Betriebssystemen |
+| ANONAAS | https://anonaas.ch | Alternative kommerzielle Variante |
 
 ## Personen
 
