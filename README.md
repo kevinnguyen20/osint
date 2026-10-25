@@ -29,6 +29,9 @@
 | OnionShare (Tor) | https://onionshare.org | Dateien verschicken und Ordner teilen über Tor-Netzwerk
 | I2P (Invisible Internet Project) | https://i2p.net/en | Alternatives Overlay-Netzwerk zu Tor |
 | Hyphanet | https://www.hyphanet.org | Alternatives Overlay-Netzwerk zu Tor |
+| |
+| **In-Browser-Lösungen** |
+| Browserling | https://www.browserling.com | Virtueller Umgebung mit unterschiedlichen Betriebssystemen und Browsern |
 
 ## Personen
 
