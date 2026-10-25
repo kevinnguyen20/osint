@@ -128,8 +128,8 @@
   - Vorgehensweise (Prozeduren): Umsetzung der Techniken in der Praxis
  
 - OPSEC-Workflow
-  - Identifizierung der kritischen Informationen: Identifizierung, Klassifizierung, Need-to-know-Prinzip
-  - Identifizierung der Antagonisten
-  - Identifizierung möglicher Schwachstellen: Risikobewertung, Priorisierung und Eintrittswahrscheinlichkeit
-  - Risikobewertung: Risikomanagement, Umgang mit Risiko, spezilisierte Dienstleister -> Verlagerung des Risikos
-  - Gegenmaßnahmen: präventiv, detektierend, reaktiv  
+  1. Identifizierung der kritischen Informationen: Identifizierung, Klassifizierung, Need-to-know-Prinzip
+  2. Identifizierung der Antagonisten
+  3. Identifizierung möglicher Schwachstellen: Risikobewertung, Priorisierung und Eintrittswahrscheinlichkeit
+  4. Risikobewertung: Risikomanagement, Umgang mit Risiko, spezilisierte Dienstleister -> Verlagerung des Risikos
+  5. Gegenmaßnahmen: präventiv, detektierend, reaktiv  
