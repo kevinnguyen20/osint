@@ -16,6 +16,8 @@
 | Kasm Workspaces | https://kasm.com | Cloud-Anbieter: Virtualisierung von Betriebssystemen und Anwendungen |
 | Windows 365 | https://www.windows365.com | Cloud-Anbieter |
 | |
+| **VPNs** |
+| hide.me | https://hide.me |
 | **Proxys** |
 | hide.me | https://hide.me/en/proxy |
 | |
