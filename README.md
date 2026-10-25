@@ -119,3 +119,10 @@
 | Karte des Bundesamtes für Eich- und Vermessungswesen | https://maps.bev.gv.at | Österreich |
 | Geoportal der Schweizer Bundesverwaltung | https://map.geo.admin.ch | Schweiz |
 | INSPIRE-Geoportal | https://inspire-geoportal.ec.europa.eu | Europa |
+
+## Notizen
+
+- Tactics, Techniques, and Procedures (TTPs)
+  - Taktiken: übergeordnete Ziele
+  - Techniken: konkrete Methode zum Erreichen des Ziels
+  - Vorgehensweise (Prozeduren): Umsetzung der Techniken in der Praxis
