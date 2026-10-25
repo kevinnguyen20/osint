@@ -126,3 +126,10 @@
   - Taktiken: übergeordnete Ziele
   - Techniken: konkrete Methode zum Erreichen des Ziels
   - Vorgehensweise (Prozeduren): Umsetzung der Techniken in der Praxis
+ 
+- OPSEC-Workflow
+  - Identifizierung der kritischen Informationen: Identifizierung, Klassifizierung, Need-to-know-Prinzip
+  - Identifizierung der Antagonisten
+  - Identifizierung möglicher Schwachstellen: Risikobewertung, Priorisierung und Eintrittswahrscheinlichkeit
+  - Risikobewertung: Risikomanagement, Umgang mit Risiko, spezilisierte Dienstleister -> Verlagerung des Risikos
+  - Gegenmaßnahmen: präventiv, detektierend, reaktiv  
