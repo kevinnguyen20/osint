@@ -31,7 +31,7 @@
 | Hyphanet | https://www.hyphanet.org | Alternatives Overlay-Netzwerk zu Tor |
 | |
 | **In-Browser-Lösungen** |
-| Browserling | https://www.browserling.com | Virtueller Umgebung mit unterschiedlichen Betriebssystemen und Browsern |
+| Browserling | https://www.browserling.com | Virtuelle Umgebung mit unterschiedlichen Betriebssystemen und Browsern |
 
 ## Personen
 
