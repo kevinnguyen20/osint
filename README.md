@@ -17,9 +17,9 @@
 | Windows 365 | https://www.windows365.com | Cloud-Anbieter |
 | |
 | **VPNs** |
-| hide.me | https://hide.me |
+| Hide.me | https://hide.me |
 | **Proxys** |
-| hide.me | https://hide.me/en/proxy |
+| Hide.me | https://hide.me/en/proxy |
 | |
 | **Overlay-Netzwerke** |
 | Tor | https://www.torproject.org |
