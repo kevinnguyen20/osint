@@ -6,7 +6,7 @@
 | --- | --- | --- |
 | **Betriebssysteme** |
 | Tails | https://tails.net |
-| Qubes OS | https://www.qubes-os.org |
+| Qubes OS | https://www.qubes-os.org | Isolation durch Virtualisierung: Ausführen von Anwendungen in abgeschottette Umgebungen |
 | |
 | **Virtualisierung** |
 | VirtualBox | https://www.virtualbox.org |
