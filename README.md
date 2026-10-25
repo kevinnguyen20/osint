@@ -24,10 +24,11 @@
 | **Overlay-Netzwerke** |
 | Tor | https://www.torproject.org |
 | IP-Lookup (Tor-Knoten) | https://metrics.torproject.org/exonerator.html |
-| Onion-Services (Tor) | https://ahmia.fi, https://onionengine.io |
-| OnionShare (Tor) | https://onionshare.org |
-| I2P (Invisible Internet Project) | https://i2p.net/en |
-| Hyphanet | https://www.hyphanet.org |
+| Linkverzeichnisse (Tor) | https://tor.link | Finden von Hidden Services im Tor-Netzwerk |
+| Onion-Services (Tor) | https://ahmia.fi, https://onionengine.io | Tor-Suchmaschinen für .onion-Adressen
+| OnionShare (Tor) | https://onionshare.org | Dateien verschicken und Ordner teilen über Tor-Netzwerk
+| I2P (Invisible Internet Project) | https://i2p.net/en | Alternatives Overlay-Netzwerk zu Tor |
+| Hyphanet | https://www.hyphanet.org | Alternatives Overlay-Netzwerk zu Tor |
 
 ## Personen
 
