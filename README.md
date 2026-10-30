@@ -41,6 +41,7 @@
 | |
 | **KI-Browser** ||
 | Browser Operator | https://browseroperator.io | Fokus auf Datenschutz und Privatsphäre, Integration von KI-Agenten |
+| Orion | https://orionbrowser.com | Nur für MacOS, Nutzung von *Quick Searches*: Suchanfrage konfigurierbar über Lesezeichen-Schlüsselwörter |
 
 ## Personen
 
