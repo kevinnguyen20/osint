@@ -38,6 +38,9 @@
 | **Browser** |
 | Brave | https://brave.com | Fokus auf Privatsphäre und Sicherheit, *Brave Shields* blockiert Werbung, Tracking, Fingerprinting und Drittanbieter-Cookies, neues Fenster mit Verbindung über Tor möglich (weniger Sicherheit als mit Tor-Browser) |
 | Mullvad | https://mullvad.net | Ziel: Kombination von Tor und VPN, Fokus auf Datenschutz und Privatsphäre, Anti-Fingerprinting-Techniken, keine Erfassung von Nutzerdaten, personalisierter Werbung oder Telemetrie |
+| |
+| **KI-Browser** ||
+| Browser Operator | https://browseroperator.io | Fokus auf Datenschutz und Privatsphäre, Integration von KI-Agenten |
 
 ## Personen
 
