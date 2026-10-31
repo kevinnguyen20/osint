@@ -62,6 +62,7 @@
 - Regelmäßige Updates
 - Least Privilege: Preisgeben von unbedingt notwenigen personenbezogen Daten (Kamera, Mikrofon, Standort und Kontakte)
 - Verschlüsselung: von Festplatten ([VeraCrypt](https://veracrypt.io)) oder Dateien/Dateinamen ([Cryptomator](https://cryptomator.org))
+- Backups nach 3-2-1-Regel: 3 Kopien auf 2 unterschiedlichen Medien + 1 Sicherung an einem anderen Ort
 
 ### Weitere Tipps
 
