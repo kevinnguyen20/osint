@@ -48,6 +48,8 @@
 | Blur | https://addons.mozilla.org/en-US/firefox/addon/blur-image-and-video | Weichzeichnen von Bilddateien auf Webseiten |
 | Copyfish | https://addons.mozilla.org/en-US/firefox/addon/copyfish-ocr-software | Erkennung von Textzeichen aus Bildern und Videos, integrierte Quicklinks zu DeepL und Google Translate |
 | Instant Data Scraper | https://chromewebstore.google.com/detail/instant-data-scraper/ofaokhiedipichpaobibbnahnkdoiiah | Erfassung von Daten auf mehreren Seiten, Export als CSV/XLSV-Datei |
+| Easy Scraper | https://easyscraper.com | Ähnlich wie *Instant Data Scraper*, Zusatzfunktion: Übergabe von URLs im CSV-Format |
+| GoFullPage | https://gofullpage.com | Erstellung von Screenshots ganzer Webseiten |
 
 
 ## Personen
