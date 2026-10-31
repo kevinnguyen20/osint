@@ -52,6 +52,10 @@
 | GoFullPage | https://gofullpage.com | Erstellung von Screenshots ganzer Webseiten |
 | Wayback Machine | https://addons.mozilla.org/en-US/firefox/addon/wayback-machine_new |
 
+### Best Practices
+- Maskierung von Emailadressen mit Email-Proxys oder Maskierungsdienste wie [SimpleLogin](https://simplelogin.io) (selbst hosten möglich) oder [Firefox Relay](https://relay.firefox.com)
+- Passwörter: lange Passwörter statt komplexe Zeichenkombinationen, keine Variation desselben Passworts, Sicherheitsfragen wie Passwörter behandeln
+- Nutzung von Passwortmanagern wie [Bitwarden](https://bitwarden.com), [KeyPassXC](https://keepassxc.org) oder dem iCloud-Schlüsselbund
 
 ## Personen
 
