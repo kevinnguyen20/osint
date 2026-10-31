@@ -50,6 +50,7 @@
 | Instant Data Scraper | https://chromewebstore.google.com/detail/instant-data-scraper/ofaokhiedipichpaobibbnahnkdoiiah | Erfassung von Daten auf mehreren Seiten, Export als CSV/XLSV-Datei |
 | Easy Scraper | https://easyscraper.com | Ähnlich wie *Instant Data Scraper*, Zusatzfunktion: Übergabe von URLs im CSV-Format |
 | GoFullPage | https://gofullpage.com | Erstellung von Screenshots ganzer Webseiten |
+| Wayback Machine | https://addons.mozilla.org/en-US/firefox/addon/wayback-machine_new |
 
 
 ## Personen
