@@ -55,7 +55,9 @@
 ### Best Practices
 - Maskierung von Emailadressen mit Email-Proxys oder Maskierungsdienste wie [SimpleLogin](https://simplelogin.io) (selbst hosten möglich) oder [Firefox Relay](https://relay.firefox.com)
 - Passwörter: lange Passwörter statt komplexe Zeichenkombinationen, keine Variation desselben Passworts, Sicherheitsfragen wie Passwörter behandeln
-- Nutzung von Passwortmanagern wie [Bitwarden](https://bitwarden.com), [KeyPassXC](https://keepassxc.org) oder dem iCloud-Schlüsselbund
+- Nutzung von Passwortmanagern wie [Bitwarden](https://bitwarden.com), [KeyPassXC](https://keepassxc.org), iCloud-Schlüsselbund oder [Proton Pass](https://proton.me/pass]
+- Passkeys
+- Multi-Faktor-Auhentifizierung (MFA): 4 Faktoren der Verifizierung der Identität (Wissen, Besitz, Inhärenz, Ort), Hardware-Token (physisches Gerät wie [Yubi Key](https://www.yubico.com)) oder Authentifizierungsapp (Softtoken) wie [Ente Auth](https://ente.com/auth)
 
 ## Personen
 
