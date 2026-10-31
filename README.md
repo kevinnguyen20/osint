@@ -57,7 +57,9 @@
 - Passwörter: lange Passwörter statt komplexe Zeichenkombinationen, keine Variation desselben Passworts, Sicherheitsfragen wie Passwörter behandeln
 - Nutzung von Passwortmanagern wie [Bitwarden](https://bitwarden.com), [KeyPassXC](https://keepassxc.org), iCloud-Schlüsselbund oder [Proton Pass](https://proton.me/pass]
 - Passkeys
-- Multi-Faktor-Auhentifizierung (MFA): 4 Faktoren der Verifizierung der Identität (Wissen, Besitz, Inhärenz, Ort), Hardware-Token (physisches Gerät wie [Yubi Key](https://www.yubico.com)) oder Authentifizierungsapp (Softtoken) wie [Ente Auth](https://ente.com/auth)
+- Multi-Faktor-Auhentifizierung (MFA): 4 Faktoren der Verifizierung der Identität (Wissen, Besitz, Inhärenz, Ort), Hardware-Token (physisches Gerät wie [Yubi Key](https://www.yubico.com)) oder Authentifizierungsapp (Softtoken) wie [Ente Auth](https://ente.com/auth); Achtung vor MFA-Fatigue!
+- Regelmäßige Updates
+- Least Privilege: Preisgeben von unbedingt notwenigen personenbezogen Daten (Kamera, Mikrofon, Standort und Kontakte), Öffnen von verdächtigen Webseiten mit [urlscan.io](https://urlscan.io)
 
 ## Personen
 
