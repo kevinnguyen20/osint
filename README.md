@@ -64,6 +64,14 @@
 - Verschlüsselung: von Festplatten ([VeraCrypt](https://veracrypt.io)) oder Dateien/Dateinamen ([Cryptomator](https://cryptomator.org))
 - Backups nach 3-2-1-Regel: 3 Kopien auf 2 unterschiedlichen Medien + 1 Sicherung an einem anderen Ort
 
+### ADAPT-Framework für OSINT-Tools
+
+- A - Assess Mission: Einsatzgebiet sowie rechtliche und technische Vorgaben
+- D - Discover Alignmen: Vergleich mehrerer Werkzeuge (Funktionen, Ergebnisse, Kosten, etc.)
+- A - Analyse Vendors: Prüfung der Entwickler und ihren Bezug auf Ethik und Sicherheit; Umgang mit Daten, Protokollen und Compliance-Anforderungen
+- P - Procure Strategically: Testläufe in eigener Umgebung
+- T - Track Metrics: Dokumentation tatsächlich genutzter Funktionen
+
 ### Weitere Tipps
 
 1.  Öffnen von verdächtigen Webseiten mit [urlscan.io](https://urlscan.io)
