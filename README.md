@@ -53,13 +53,21 @@
 | Wayback Machine | https://addons.mozilla.org/en-US/firefox/addon/wayback-machine_new |
 
 ### Best Practices
+
 - Maskierung von Emailadressen mit Email-Proxys oder Maskierungsdienste wie [SimpleLogin](https://simplelogin.io) (selbst hosten möglich) oder [Firefox Relay](https://relay.firefox.com)
 - Passwörter: lange Passwörter statt komplexe Zeichenkombinationen, keine Variation desselben Passworts, Sicherheitsfragen wie Passwörter behandeln
 - Nutzung von Passwortmanagern wie [Bitwarden](https://bitwarden.com), [KeyPassXC](https://keepassxc.org), iCloud-Schlüsselbund oder [Proton Pass](https://proton.me/pass]
 - Passkeys
 - Multi-Faktor-Auhentifizierung (MFA): 4 Faktoren der Verifizierung der Identität (Wissen, Besitz, Inhärenz, Ort), Hardware-Token (physisches Gerät wie [Yubi Key](https://www.yubico.com)) oder Authentifizierungsapp (Softtoken) wie [Ente Auth](https://ente.com/auth); Achtung vor MFA-Fatigue!
 - Regelmäßige Updates
-- Least Privilege: Preisgeben von unbedingt notwenigen personenbezogen Daten (Kamera, Mikrofon, Standort und Kontakte), Öffnen von verdächtigen Webseiten mit [urlscan.io](https://urlscan.io)
+- Least Privilege: Preisgeben von unbedingt notwenigen personenbezogen Daten (Kamera, Mikrofon, Standort und Kontakte)
+- Verschlüsselung: von Festplatten ([VeraCrypt](https://veracrypt.io)) oder Dateien/Dateinamen ([Cryptomator](https://cryptomator.org))
+
+### Weitere Tipps
+
+1.  Öffnen von verdächtigen Webseiten mit [urlscan.io](https://urlscan.io)
+2.  Verdächtige Anhänge wie Office-Dokumente oder PDFs: [Dangerzone](https://dangerzone.rocks)
+3.  Live-Systeme
 
 ## Personen
 
