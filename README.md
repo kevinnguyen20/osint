@@ -39,10 +39,15 @@
 | Brave | https://brave.com | Fokus auf Privatsphäre und Sicherheit, *Brave Shields* blockiert Werbung, Tracking, Fingerprinting und Drittanbieter-Cookies, neues Fenster mit Verbindung über Tor möglich (weniger Sicherheit als mit Tor-Browser) |
 | Mullvad | https://mullvad.net | Ziel: Kombination von Tor und VPN, Fokus auf Datenschutz und Privatsphäre, Anti-Fingerprinting-Techniken, keine Erfassung von Nutzerdaten, personalisierter Werbung oder Telemetrie |
 | |
-| **KI-Browser** ||
+| **KI-Browser** |
 | Browser Operator | https://browseroperator.io | Fokus auf Datenschutz und Privatsphäre, Integration von KI-Agenten |
 | Orion | https://orionbrowser.com | Nur für MacOS, Nutzung von *Quick Searches*: Suchanfrage konfigurierbar über Lesezeichen-Schlüsselwörter |
 | Comet | https://www.perplexity.ai/comet | Fokus auf KI-Assistent und autonome Agenten |
+| |
+| **Plug-ins** |
+| Blur | https://addons.mozilla.org/en-US/firefox/addon/blur-image-and-video | Weichzeichnen von Bilddateien auf Webseiten |
+| Copyfish | https://addons.mozilla.org/en-US/firefox/addon/copyfish-ocr-software | Erkennung von Textzeichen aus Bildern und Videos, integrierte Quicklinks zu DeepL und Google Translate |
+
 
 ## Personen
 
