@@ -184,3 +184,12 @@
   4. Risikobewertung: Risikomanagement, Umgang mit Risiko, spezilisierte Dienstleister -> Verlagerung des Risikos
   5. Gegenmaßnahmen: präventiv, detektierend, reaktiv
 - Sock Puppet: Rechercheaccount
+
+### Intelligence Cycle
+
+1. Planung
+2. Sammlung
+3. Verarbeitung
+4. Analyse
+5. Verbreitung
+6. Feedback
