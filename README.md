@@ -80,7 +80,15 @@
 
 ### Sonstiges
 
-- Abspeichern von Webseiten: [HTTrack](https://www.httrack.com) oder [SingleFile](https://www.getsinglefile.com)
+- Abspeichern von Webseiten: [HTTrack](https://www.httrack.com), [SingleFile](https://www.getsinglefile.com) oder mit `wget`:
+
+```
+wget [option]... [URL]
+      --wait=2 --limitrate=20K --no-clubber
+      --recursive --level=5 --no-parent --domains example.com
+      --page-requisites --convert-links --adjust-extension
+      --user-agent=Mozilla -e robots=off
+```
 
 ## Personen
 
