@@ -89,6 +89,7 @@ wget [option]... [URL]
       --page-requisites --convert-links --adjust-extension
       --user-agent=Mozilla -e robots=off
 ```
+- Download von Dateien: [JDownloader](https://jdownloader.org), Download Shuttle, [Cyberduck](https://cyberduck.io), und [FileZilla](https://filezilla-project.org)
 
 ## Personen
 
