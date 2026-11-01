@@ -78,6 +78,10 @@
 2.  Verdächtige Anhänge wie Office-Dokumente oder PDFs: [Dangerzone](https://dangerzone.rocks)
 3.  Live-Systeme
 
+### Sonstiges
+
+- Abspeichern von Webseiten: [HTTrack](https://www.httrack.com) oder [SingleFile](https://www.getsinglefile.com)
+
 ## Personen
 
 | Name | Link | Bermerkung |
