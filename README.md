@@ -147,6 +147,17 @@ wget [option]... [URL]
 | `udm=50` | KI-Modus |
 | `udm=56` | Minimalistische Version von `udm=14` |
 
+### Inverse Bildersuche
+
+| Name | Link | Bemerkung |
+| --- | --- | --- |
+| Google Images | https://images.google.com |
+| Bing | https://www.bing.com/visualsearch |
+| Yandex | https://yandex.com/images |
+| TinEye | https://www.tineye.com |
+| Stolen Camera Finder | https://www.stolencamerafinder.com |
+| Global Brand Database | https://brand-db.wipo.int/en/similarlogo |
+
 ## Personen
 
 | Name | Link | Bermerkung |
