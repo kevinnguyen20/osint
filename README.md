@@ -219,7 +219,7 @@ wget [option]... [URL]
 | Epieos | https://epieos.com |
 | Protonmail | https://api.protonmail.ch/pks/lookup?op=index&search=<email_address> |
 
-### Leaks
+#### Leaks
 
 | Name | Link |
 | --- | --- |
@@ -228,7 +228,7 @@ wget [option]... [URL]
 | Have I Been Pwned | https://haveibeenpwned.com |
 | BreachDirectory | https://breachdirectory.org |
 
-## Orten
+### Orten
 
 | Name | Link | Bemerkung |
 | --- | --- | --- |
