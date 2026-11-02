@@ -118,6 +118,11 @@ wget [option]... [URL]
 | Justizportal des Bundes und der Länder | https://justiz.de/onlinedienste/rechtsprechung/index.php |
 | OpenJur | https://openjur.de |
 | judyrecords | https://judyrecords.com | US-Gerichtsentscheidungen |
+| |
+| **Akademische Suchmaschinen** |
+| Google Scholar | https://scholar.google.com |
+| arXiv | https://arxiv.org | Zugang zu vielen Preprints |
+| Karlsruher Virtuellen Katalog (KVK) | https://kvk.bibliothek.kit.edu |
 
 #### Sonstiges
 - Google-Suche mit Unified Data Model (UDM)-Parameter steuern (z.B. `https://www.google.com/search?q=nature&udm=2`), offiziell nicht dokumentiert
