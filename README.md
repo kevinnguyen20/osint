@@ -110,6 +110,7 @@ wget [option]... [URL]
 | Qwant | https://www.qwant.com | Eigener Index, Ergänzung durch Bing |
 | Brave Search | https://search.brave.com | Eigener Index, keine Profilbildung |
 | Swisscows | https://swisscows.com | Keine Profilbidlung, keine Suchhistorie, Werbeanzeigen nur auf Basis von Suchanfragen |
+| Mojeek | https://www.mojeek.com | Eigener Index, kein Tracking |
 
 #### Sonstiges
 - Google-Suche mit Unified Data Model (UDM)-Parameter steuern (z.B. `https://www.google.com/search?q=nature&udm=2`), offiziell nicht dokumentiert
