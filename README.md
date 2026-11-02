@@ -186,7 +186,7 @@ wget [option]... [URL]
 | **Foto-Management** | |
 | digiKam | https://digikam.org |
 
-### Telefonnummer
+#### Telefonnummer
 
 | Name | Link | Bermerkung |
 | --- | --- | --- |
@@ -204,7 +204,7 @@ wget [option]... [URL]
 | Clever Dialer | https://www.cleverdialer.de |
 | Epieos | https://epieos.com |
 
-### Email-Adresse
+#### Email-Adresse
 
 | Name | Link |
 | --- | --- |
