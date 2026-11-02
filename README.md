@@ -111,6 +111,8 @@ wget [option]... [URL]
 | Brave Search | https://search.brave.com | Eigener Index, keine Profilbildung |
 | Swisscows | https://swisscows.com | Keine Profilbidlung, keine Suchhistorie, Werbeanzeigen nur auf Basis von Suchanfragen |
 | Mojeek | https://www.mojeek.com | Eigener Index, kein Tracking |
+| Carrot² | https://search.carrot2.org/#/search/web | Metasuchmaschine mit thematischem Clsutering |
+| eTools.ch | https://www.etools.ch | Bestmögliche Ergebnisse, maximaler Datenschutz |
 
 #### Sonstiges
 - Google-Suche mit Unified Data Model (UDM)-Parameter steuern (z.B. `https://www.google.com/search?q=nature&udm=2`), offiziell nicht dokumentiert
