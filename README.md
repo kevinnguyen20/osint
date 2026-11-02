@@ -107,6 +107,9 @@ wget [option]... [URL]
 | Wolfram Alpha | https://wolframalpha.com |
 | Startpage | https://www.startpage.com | Proxy zwischen Google/Bing und Nutzer, Fokus auf Privatsphäre |
 | DuckDuckGo | https://duckduckgo.com | Nützlich: https://duckduckgo.com/bangs wie `!yt`, `!w`, `!git` oder `!heise` |
+| Qwant | https://www.qwant.com | Eigener Index, Ergänzung durch Bing |
+| Brave Search | https://search.brave.com | Eigener Index, keine Profilbildung |
+| Swisscows | https://swisscows.com | Keine Profilbidlung, keine Suchhistorie, Werbeanzeigen nur auf Basis von Suchanfragen |
 
 #### Sonstiges
 - Google-Suche mit Unified Data Model (UDM)-Parameter steuern (z.B. `https://www.google.com/search?q=nature&udm=2`), offiziell nicht dokumentiert
