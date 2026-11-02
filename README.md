@@ -246,7 +246,7 @@ wget [option]... [URL]
 | |
 | **Öffentliche Karten** |
 | Geoportal | https://www.geoportal.de | Deutschland
-| GEOLAMD | https://geoland.at | Österreich |
+| GEOLAND | https://geoland.at | Österreich |
 | basemap.at | https://basemap.at | Österreich |
 | Karte des Bundesamtes für Eich- und Vermessungswesen | https://maps.bev.gv.at | Österreich |
 | Geoportal der Schweizer Bundesverwaltung | https://map.geo.admin.ch | Schweiz |
