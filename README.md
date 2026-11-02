@@ -1,6 +1,6 @@
 # osint
 
-## Einrichten
+## OPSEC und Planung
 
 | Name | Link | Bemerkung |
 | --- | --- | --- |
@@ -90,6 +90,11 @@ wget [option]... [URL]
       --user-agent=Mozilla -e robots=off
 ```
 - Download von Dateien: [JDownloader](https://jdownloader.org), Download Shuttle, [Cyberduck](https://cyberduck.io), und [FileZilla](https://filezilla-project.org)
+
+## Sammlung
+
+| Name | Link | Bemerkung |
+| Google Dorks in der Exploit Database | https://www.exploit-db.com/google-hacking-database |
 
 ## Personen
 
