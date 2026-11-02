@@ -113,6 +113,11 @@ wget [option]... [URL]
 | Mojeek | https://www.mojeek.com | Eigener Index, kein Tracking |
 | Carrot² | https://search.carrot2.org/#/search/web | Metasuchmaschine mit thematischem Clsutering |
 | eTools.ch | https://www.etools.ch | Bestmögliche Ergebnisse, maximaler Datenschutz |
+| |
+| **Gerichtsentscheidungen** |
+| Justizportal des Bundes und der Länder | https://justiz.de/onlinedienste/rechtsprechung/index.php |
+| OpenJur | https://openjur.de |
+| judyrecords | https://judyrecords.com | US-Gerichtsentscheidungen |
 
 #### Sonstiges
 - Google-Suche mit Unified Data Model (UDM)-Parameter steuern (z.B. `https://www.google.com/search?q=nature&udm=2`), offiziell nicht dokumentiert
