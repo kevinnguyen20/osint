@@ -94,6 +94,7 @@ wget [option]... [URL]
 ## Sammlung
 
 | Name | Link | Bemerkung |
+| --- | --- | --- |
 | Google Dorks in der Exploit Database | https://www.exploit-db.com/google-hacking-database |
 
 ## Personen
