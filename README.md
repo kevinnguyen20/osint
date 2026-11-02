@@ -123,6 +123,13 @@ wget [option]... [URL]
 | Google Scholar | https://scholar.google.com |
 | arXiv | https://arxiv.org | Zugang zu vielen Preprints |
 | Karlsruher Virtuellen Katalog (KVK) | https://kvk.bibliothek.kit.edu |
+| |
+| **KI-Suchmöglichkeiten** |
+| ChatGPT | https://www.chatgpt.com |
+| Perplexity | https://www.perplexity.ai |
+| Mistral Chat | https://chat.mistral.ai |
+| Claude.ai | https://claude.ai |
+| Proton Lumo | https://lumo.proton.me |
 
 #### Sonstiges
 - Google-Suche mit Unified Data Model (UDM)-Parameter steuern (z.B. `https://www.google.com/search?q=nature&udm=2`), offiziell nicht dokumentiert
