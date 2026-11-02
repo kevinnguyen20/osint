@@ -100,6 +100,12 @@ wget [option]... [URL]
 | **Google** |
 | Google Dorks in der Exploit Database | https://www.exploit-db.com/google-hacking-database |
 | Erweiterte Suche von Google | https://www.google.com/advanced_search |
+| |
+| **Andere** |
+| Yandex | https://www.yandex.com |
+| Baidu | https://www.baidu.com |
+| Wolfram Alpha | https://wolframalpha.com |
+| Startpage | https://www.startpage.com | Proxy zwischen Google/Bing und Nutzer, Fokus auf Privatsphäre |
 
 #### Sonstiges
 - Google-Suche mit Unified Data Model (UDM)-Parameter steuern (z.B. `https://www.google.com/search?q=nature&udm=2`), offiziell nicht dokumentiert
