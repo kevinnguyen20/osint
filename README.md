@@ -156,7 +156,7 @@ wget [option]... [URL]
 | Yandex | https://yandex.com/images |
 | TinEye | https://www.tineye.com |
 | Stolen Camera Finder | https://www.stolencamerafinder.com |
-| Global Brand Database | https://brand-db.wipo.int/en/similarlogo |
+| Global Brand Database | https://branddb.wipo.int/en/similarlogo |
 
 ## Personen
 
