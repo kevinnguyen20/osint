@@ -106,7 +106,7 @@ wget [option]... [URL]
 | Baidu | https://www.baidu.com |
 | Wolfram Alpha | https://wolframalpha.com |
 | Startpage | https://www.startpage.com | Proxy zwischen Google/Bing und Nutzer, Fokus auf Privatsphäre |
-| DuckDuckGo | https://duckduckgo.com | Nützlich: https://duckduckgo.com/bangs wie `!yt`, `!git` oder `!heise` |
+| DuckDuckGo | https://duckduckgo.com | Nützlich: https://duckduckgo.com/bangs wie `!yt`, `!w`, `!git` oder `!heise` |
 
 #### Sonstiges
 - Google-Suche mit Unified Data Model (UDM)-Parameter steuern (z.B. `https://www.google.com/search?q=nature&udm=2`), offiziell nicht dokumentiert
