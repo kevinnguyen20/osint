@@ -93,10 +93,29 @@ wget [option]... [URL]
 
 ## Sammlung
 
+### Suchamschinen
+
 | Name | Link | Bemerkung |
 | --- | --- | --- |
+| **Google** |
 | Google Dorks in der Exploit Database | https://www.exploit-db.com/google-hacking-database |
 | Erweiterte Suche von Google | https://www.google.com/advanced_search |
+
+#### Sonstiges
+- Google-Suche mit Unified Data Model (UDM)-Parameter steuern (z.B. `https://www.google.com/search?q=nature&udm=2`), offiziell nicht dokumentiert
+
+| Parameter | Bedeutung |
+| --- | --- |
+| `udm=2` | Bildersuche |
+| `udm=7` | Videos |
+| `udm=12` | News |
+| `udm=14` | Web-Modus |
+| `udm=18` | Foren |
+| `udm=28` | Shopping |
+| `udm=37` | Produktinfos |
+| `udm=48` | Exakte Treffer |
+| `udm=50` | KI-Modus |
+| `udm=56` | Minimalistische Version von `udm=14` |
 
 ## Personen
 
