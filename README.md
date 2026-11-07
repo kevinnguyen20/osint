@@ -287,11 +287,12 @@ wget [option]... [URL]
 | Geoportal für Frankfurt | https://geoportal.frankfurt.de/karte |
 | |
 | **Satellitenbilder** |
-| Sentinel-2 |
-| Landsat |
-| Maxar |
-| Planet Labs |
-| Airbus |
+| Copernicus Browser | https://browser.dataspace.copernicus.eu |
+| USGS EarthExplorer | https://earthexplorer.usgs.gov |
+| NASA Worldview | https://worldview.earthdata.nasa.gov |
+| NASA FIRMS | https://firms.modaps.eosdis.nasa.gov/map | Karten mit potentiellen Bränden |
+| Google Earth | https://earth.google.com |
+| Earth Copilot | https://github.com/microsoft/Earth-Copilot | KI-basierte Open-Source-Anwendung zur interaktiven Suche mit Satellitenbildern |
 
 
 ## Notizen
