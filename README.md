@@ -278,5 +278,9 @@ wget [option]... [URL]
 | Bing Streetside | | Regional eingeschränkter als Google Street View |
 | Mapillary | https://mapillary.com/app | 
 | KartaView | https://kartaview.org/map | Fokus auf Asien |
+| |
+| **Luft- und Drohnenbilder** |
+| OpenAerialMap | https://imagery.hotosm.org/browse |
+| SkyPixel | https://www.skypixel.com |
 
 ## Notizen
