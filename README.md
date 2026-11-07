@@ -276,7 +276,7 @@ wget [option]... [URL]
 | Apple Look Around | | Primär für urbane Gebiete, Alternative für Nicht-Apple-Nutzer: https://lookmap.skzk.dev |
 | Yandex Panoramas/Mirrors | | Russland und Osteuropa
 | Bing Streetside | | Regional eingeschränkter als Google Street View |
-| Mapillary | | 
-| KartaView | | Fokus auf Asien |
+| Mapillary | https://mapillary.com/app | 
+| KartaView | https://kartaview.org/map | Fokus auf Asien |
 
 ## Notizen
