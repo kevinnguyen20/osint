@@ -272,7 +272,7 @@ wget [option]... [URL]
 | INSPIRE-Geoportal | https://data.europa.eu | Europa |
 | |
 | **Ground-Level** |
-| Google Street View | | Hohe globale Abdeckung |
+| Google Street View | | Hohe globale Abdeckung, interessant auch [all text in nyc](https://alltext.nyc): mit OCR ermittelte Texte aus Bildmaterial von Google Street View für New York City |
 | Apple Look Around | | Primär für urbane Gebiete |
 | Yandex Panoramas/Mirrors | | Russland und Osteuropa
 | Bing Streetside | | Regional eingeschränkter als Google Street View |
