@@ -247,7 +247,7 @@ wget [option]... [URL]
 | Have I Been Pwned | https://haveibeenpwned.com |
 | BreachDirectory | https://breachdirectory.org |
 
-### Orten
+### Orte
 
 | Name | Link | Bemerkung |
 | --- | --- | --- |
@@ -285,5 +285,13 @@ wget [option]... [URL]
 | Geoportal | https://www.geoportal.de/map.html |
 | Luftbild vom Bundesamt für Eich- und Vermessungswesen | https://www.bev.gv.at/Services/Produkte/Luftbildprodukte/Luftbild.html |
 | Geoportal für Frankfurt | https://geoportal.frankfurt.de/karte |
+| |
+| **Satellitenbilder** |
+| Sentinel-2 |
+| Landsat |
+| Maxar |
+| Planet Labs |
+| Airbus |
+
 
 ## Notizen
