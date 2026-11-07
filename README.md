@@ -293,6 +293,6 @@ wget [option]... [URL]
 | NASA FIRMS | https://firms.modaps.eosdis.nasa.gov/map | Karten mit potentiellen Bränden |
 | Google Earth | https://earth.google.com |
 | Earth Copilot | https://github.com/microsoft/Earth-Copilot | KI-basierte Open-Source-Anwendung zur interaktiven Suche mit Satellitenbildern |
-
+| 3D-Satellitentracker | https://app.keeptrack.space |
 
 ## Notizen
