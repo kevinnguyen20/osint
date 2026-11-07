@@ -282,5 +282,8 @@ wget [option]... [URL]
 | **Luft- und Drohnenbilder** |
 | OpenAerialMap | https://imagery.hotosm.org/browse |
 | SkyPixel | https://www.skypixel.com |
+| Geoportal | https://www.geoportal.de/map.html |
+| Luftbild vom Bundesamt für Eich- und Vermessungswesen | https://www.bev.gv.at/Services/Produkte/Luftbildprodukte/Luftbild.html |
+| Geoportal für Frankfurt | https://geoportal.frankfurt.de/karte |
 
 ## Notizen
