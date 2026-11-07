@@ -294,5 +294,10 @@ wget [option]... [URL]
 | Google Earth | https://earth.google.com |
 | Earth Copilot | https://github.com/microsoft/Earth-Copilot | KI-basierte Open-Source-Anwendung zur interaktiven Suche mit Satellitenbildern |
 | 3D-Satellitentracker | https://app.keeptrack.space |
+| |
+| **Webcams** |
+| WorldCam | https://worldcam.eu/map |
+| Shodan | https://www.shodan.io | Webcams von Internetgeräten in Echtzeit |
+| Windy.com | https://www.windy.com/p:cams |
 
 ## Notizen
