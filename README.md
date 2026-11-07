@@ -273,7 +273,7 @@ wget [option]... [URL]
 | |
 | **Ground-Level** |
 | Google Street View | | Hohe globale Abdeckung, interessant auch [all text in nyc](https://alltext.nyc): mit OCR ermittelte Texte aus Bildmaterial von Google Street View für New York City |
-| Apple Look Around | | Primär für urbane Gebiete |
+| Apple Look Around | | Primär für urbane Gebiete, Alternative für Nicht-Apple-Nutzer: https://lookmap.skzk.dev |
 | Yandex Panoramas/Mirrors | | Russland und Osteuropa
 | Bing Streetside | | Regional eingeschränkter als Google Street View |
 | Mapillary | | 
