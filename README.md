@@ -304,6 +304,7 @@ wget [option]... [URL]
 | ImmoScout24 | https://www.immobilienscout24.de/immobilienpreise | Interaktive Karte, Details zu Miet-/Kaufpreisen, Demografie und Marktentwicklung zu Deutschland |
 | Mapio.net | https://mapio.net | Internationale Suchmaschine für Immobilienanzeigen |
 | GeoMap | https://app.geomap.immo | Auch Details zur Kaufkraft, Kriminalitätsstatistiken, Hochwassergefahren, Lärmkarten |
+| |
 | **Kartentools** |
 | Google Earth | | Kombination aus (historischen) Satellitenbildern, Luftbildern, Geodaten, 3D-Modelle, Material von Google Street View und nutzergenerierte Fotos |
 | Live Universal Awareness Map (Liveuamap) | https://liveuamap.com | Interaktive Karte mit georeferenzierten Informationen zu globalen Konflikten, Krisen und andere sicherheitsrelevante Ereignisse |
