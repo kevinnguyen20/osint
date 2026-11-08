@@ -308,5 +308,19 @@ wget [option]... [URL]
 | **Kartentools** |
 | Google Earth | | Kombination aus (historischen) Satellitenbildern, Luftbildern, Geodaten, 3D-Modelle, Material von Google Street View und nutzergenerierte Fotos |
 | Live Universal Awareness Map (Liveuamap) | https://liveuamap.com | Interaktive Karte mit georeferenzierten Informationen zu globalen Konflikten, Krisen und andere sicherheitsrelevante Ereignisse |
+| MapChecking | https://mapchecking.com | Schätzung von Menschen auf einem Platz |
+| TravelTime | https://app.traveltime.com | Visualisierung von Kartenbereichen innerhalb eines bestimmten Zeitraumes mit unterschiedlichen Fortbewegungsmitteln |
+| GPX Studio | https://gpx.studio.de | Tool zum Bearbeiten, Visualisieren und Analysieren von GPX-Daten (GPS-Tracks) mit Routen, Höhenprofile und Geschwindigkeiten |
+| PeakFinder | https://www.peakfinder.com | Generierung von 360°-Panoramaansichten der umliegenden Berggipfel eines beliebigen Standpunktes |
+| Overpass Turbo | https://overpass-turbo.eu |
+| Bellingcat OpenStreetMap Search | https://osm-search.bellingcat.com |
+| SPOT | https://www.findthatspot.io |
+
+### Verkehrsmitteln
+
+| Name | Link | Bemerkungen |
+| --- | --- | --- |
+| **Landfahrzeuge** |
+| CarNet.ai | https://carnet.ai |
 
 ## Notizen
