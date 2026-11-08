@@ -303,7 +303,7 @@ wget [option]... [URL]
 #### Immobilien
 
 | Name | Link | Bemerkung |
-| |
+| --- | --- | --- |
 | ImmoScout24 | https://www.immobilienscout24.de/immobilienpreise | Interaktive Karte, Details zu Miet-/Kaufpreisen, Demografie und Marktentwicklung zu Deutschland |
 | Mapio.net | https://mapio.net | Internationale Suchmaschine für Immobilienanzeigen |
 | GeoMap | https://app.geomap.immo | Auch Details zur Kaufkraft, Kriminalitätsstatistiken, Hochwassergefahren, Lärmkarten |
