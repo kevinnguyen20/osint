@@ -322,5 +322,18 @@ wget [option]... [URL]
 | --- | --- | --- |
 | **Landfahrzeuge** |
 | CarNet.ai | https://carnet.ai |
+| Mobile.de | https://www.mobile.de |
+| |
+| **Kennzeichen** |
+| Deutsche Kennzeichen | https://www.kba.de/DE/Service/Kennzeichen/Functions/kennzeichen.html |
+| Geoportal.de | https://www.geoportal.de/view/E787B741-BABE-4211-A532-4FC0CDF1D9BD |
+| Autokennzeichen.de | https://autokennzeichen.de | Auch mit Sonderkennzeichen |
+| Autokennzeichen.de (internationale Kennzeichen) | https://autokennzeichen.de/internationale-autokennzeichen |
+| €uroplates | https://www.europlates.eu | Sammlung von Kennzeichenfotos |
+| License Plates of the World | http://www.worldlicenseplates.com | Umfangreiche Datenbank zu Kennzeichen |
+| PlatesMania | https://platesmania.com |
+| PlatesMania Autoverzeichnis | https://platemania.com/avto | Fotos zu unterschiedlichen Automarken |
+| PlatesMania Transportunternehmen | https://platemania.com/transcompany | Fotos zu Spediteuren |
+| Autogespot | https://www.autogespot.com | Spezialisierung auf Luxus-/Sportfahrzeuge, Fotos von exklusiven Fahrzeugen |
 
 ## Notizen
