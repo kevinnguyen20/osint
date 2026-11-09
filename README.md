@@ -349,6 +349,8 @@ wget [option]... [URL]
 | OpenRailwayMap | https://www.openrailwaymap.org | Detaillierte Abbildung des weltweiten Bahnstreckennetz |
 | zugfinder.net | https://www.zugfinder.net | Echtzeit-Verfolgung von Zügen, historische Zugläufe und detaillierte Informationen zu einzelnen Zügen |
 | | https://bahn.expert | Fahrplandaten, Statistiken, Streckenanalysen |
+| Trainspottingmaps.com | https://www.trainspotting-maps.com |
+| Drehscheibe Online | 
 
 #### Notizen
 
