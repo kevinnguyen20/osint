@@ -341,7 +341,17 @@ wget [option]... [URL]
 | VIN-Decoder | https://vpic.nhtsa.dot.gov/decoder | Informationen über Hersteller, Modell, Baujahr, spezifische Ausstattungsmerkmale, Motorvarianten und Produktionsstandort |
 | |
 | **ÖPNV** |
+| TRAVIC | https://travic.app | Aktuelle Verkehrsgeschehen auf einer interaktiven Karte |
+| geOps | https://mobility.portal.geops.io | Welteweite Live-Positionen von ÖPNV |
+| |
+| **Züge** |
+| 
 
+#### Notizen
+
+- VIN: Vehicle Identification Number oder auch
+- FIN: Fahrgestell- oder Fahrzeugidentifikationsnummer, 17-stellige Seriennummer und eindeutige Zuweisung für jedes Fahrzeug
+  - Enthält Informationen über Hersteller, Modell, Baujahr, spezifische Ausstattungsmerkmale und Produktionsstandort
 
 
 ## Notizen
