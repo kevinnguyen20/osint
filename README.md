@@ -346,6 +346,7 @@ wget [option]... [URL]
 | |
 | **Züge** |
 | Datenbank Triebfahrzeuge | https://www.revisionsdaten.de/tfzdatenbank/index.php |
+| OpenRailwayMap | https://www.openrailwaymap.org | Detaillierte Abbildung des weltweiten Bahnstreckennetz |
 
 #### Notizen
 
@@ -354,7 +355,10 @@ wget [option]... [URL]
   - Enthält Informationen über Hersteller, Modell, Baujahr, spezifische Ausstattungsmerkmale und Produktionsstandort
 - Züge besitzen nationale Baureihennummer
   - Triebfahrzeuge (Lokomotiven und Triebwagen) haben eigene Baureihen
-  - Wagen (Reisezug- und Güterwagen) separat klassifiziert  
+  - Wagen (Reisezug- und Güterwagen) separat klassifiziert
+- UIC-Kennzeichnung (Internationale Eisenbahnunion): zwölf Ziffern zur eindeutigen Identifikation von Schienenfahrzeugen europaweit
+  - Triebfahrzeuge und (alle) Wagen verfügen über eine eindeutige Kennziffer
+  - Informationen über Code für Austauschverfahren, Ländercode, Gattungskennzahlen, Ordnungsnummer und Prüfziffer
 
 
 ## Notizen
