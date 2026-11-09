@@ -345,7 +345,7 @@ wget [option]... [URL]
 | geOps | https://mobility.portal.geops.io | Welteweite Live-Positionen von ÖPNV |
 | |
 | **Züge** |
-| | https://www.revisionsdaten.de/tfzdatenbank/index.php |
+| Datenbank Triebfahrzeuge | https://www.revisionsdaten.de/tfzdatenbank/index.php |
 
 #### Notizen
 
