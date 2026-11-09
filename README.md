@@ -345,13 +345,16 @@ wget [option]... [URL]
 | geOps | https://mobility.portal.geops.io | Welteweite Live-Positionen von ÖPNV |
 | |
 | **Züge** |
-| 
+| | https://www.revisionsdaten.de/tfzdatenbank/index.php |
 
 #### Notizen
 
 - VIN: Vehicle Identification Number oder auch
 - FIN: Fahrgestell- oder Fahrzeugidentifikationsnummer, 17-stellige Seriennummer und eindeutige Zuweisung für jedes Fahrzeug
   - Enthält Informationen über Hersteller, Modell, Baujahr, spezifische Ausstattungsmerkmale und Produktionsstandort
+- Züge besitzen nationale Baureihennummer
+  - Triebfahrzeuge (Lokomotiven und Triebwagen) haben eigene Baureihen
+  - Wagen (Reisezug- und Güterwagen) separat klassifiziert  
 
 
 ## Notizen
