@@ -335,5 +335,13 @@ wget [option]... [URL]
 | PlatesMania Autoverzeichnis | https://platemania.com/avto | Fotos zu unterschiedlichen Automarken |
 | PlatesMania Transportunternehmen | https://platemania.com/transcompany | Fotos zu Spediteuren |
 | Autogespot | https://www.autogespot.com | Spezialisierung auf Luxus-/Sportfahrzeuge, Fotos von exklusiven Fahrzeugen |
+| |
+| **Vehicle Identification Number** |
+| VINCheck | https://www.nicb.org/vincheck | Auskunft über Diebstahl oder Totalschaden |
+| VIN-Decoder | https://vpic.nhtsa.dot.gov/decoder | Informationen über Hersteller, Modell, Baujahr, spezifische Ausstattungsmerkmale, Motorvarianten und Produktionsstandort |
+| |
+| **ÖPNV** |
+
+
 
 ## Notizen
