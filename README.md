@@ -376,6 +376,11 @@ wget [option]... [URL]
 - UIC-Kennzeichnung (Internationale Eisenbahnunion): zwölf Ziffern zur eindeutigen Identifikation von Schienenfahrzeugen europaweit
   - Triebfahrzeuge und (alle) Wagen verfügen über eine eindeutige Kennziffer
   - Informationen über Code für Austauschverfahren, Ländercode, Gattungskennzahlen, Ordnungsnummer und Prüfziffer
+- MMSI (Maritime Mobile Service Identity): eindeutige, neunstellige Schiffskennung
+  - Ersten drei Ziffern MID (Maritime Identification Digits): Land der Registrierung
+  - Kann sich ändern bei Flaggenwechsel oder Ersetzung der Kommunikationsausrüstung
+- IMO (Internation Maritime Organization Nummer: Dauerhaft mit Schiff verbunden
+  - Präfix IMO sowie siebenstellige Zahl
 
 
 ## Notizen
