@@ -372,6 +372,18 @@ wget [option]... [URL]
 | RadarBox | https://www.radarbox.com | 
 | OpenSky Network | https://map.opensky-network.org | Leistungsfähige Plattform für Luftverkehr-OSINT, Echtzeit-Tracking, Filteroptionen, Wetterintegration, technische Metadaten |
 | AviationDB | https://aviationdb.com | Detaillierte Informationen zu Flugzeugeigentümern, Registrierungshistorien, technische Spezifikationen und Betreiberstrukturen |
+| |
+| **Flugzeug-Webcams, Social Media, Spotter-Foren** |
+| Jetphotos | https://www.jetphotos.com | Umfangreiche Bildarchive |
+| Planespotters.net | https://www.planespotters.net/photos | Filter nach Kennung, Airline, Flugzeugmodell, Land, verwendete Kamera |
+| Airport-data.com | https://airport-data.com | Online-Datenbank für Luftfahrtinformationen mit weltweiter Abdeckung über Flugzeugdaten, Registrierungsnummer, Seriennummer, Typ, Betreiber, Besitzerhistorie |
+| |
+| **Glider-Tracking** |
+| Glidertracker | https://glidertracker.de | Erfassung von Segelflugzeugen in Echtzeit |
+| Gliderradar | https://www.gliderradar.com | Alternative |
+| |
+| **Drohnen-Remote-ID** |
+| Dronetag | https://dronetag.app | Bewegung, Registrierung und Betreiber von Drohnen |
 
 #### Notizen
 
