@@ -361,9 +361,9 @@ wget [option]... [URL]
 | |
 | **Luftfahrzeuge** |
 | Airport Codes | https://airportcodes.aero | Weltweiter Katalog gängiger Flughafencodes, Übersicht zu internationalen Verkehrflughäfen |
-| https://www.airportprofile.com | Informationen zu Flughäfen, Standortdaten und Codes |
-| https://www.openairportmap.org | Interaktive Karte mit Flughäfen |
-| https://ourairports.com | Suchen von Flughäfen nach Land, Region, Code sowie Zusatzinformationen wie Ansprechpartner oder Frequenzen |
+| Airports | https://www.airportprofile.com | Informationen zu Flughäfen, Standortdaten und Codes |
+| openairportmap.com | https://www.openairportmap.org | Interaktive Karte mit Flughäfen |
+| OurAirPorts | https://ourairports.com | Suchen von Flughäfen nach Land, Region, Code sowie Zusatzinformationen wie Ansprechpartner oder Frequenzen |
 
 #### Notizen
 
