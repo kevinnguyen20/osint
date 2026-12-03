@@ -360,6 +360,10 @@ wget [option]... [URL]
 | Cerulean | https://cerulean.skytruth.org | Erkennung von Schiffsemissionen, Ölverschmutzungen, verdächtige Aktivitäten |
 | |
 | **Luftfahrzeuge** |
+| Airport Codes | https://airportcodes.aero | Weltweiter Katalog gängiger Flughafencodes, Übersicht zu internationalen Verkehrflughäfen |
+| https://www.airportprofile.com | Informationen zu Flughäfen, Standortdaten und Codes |
+| https://www.openairportmap.org | Interaktive Karte mit Flughäfen |
+| https://ourairports.com | Suchen von Flughäfen nach Land, Region, Code sowie Zusatzinformationen wie Ansprechpartner oder Frequenzen |
 
 #### Notizen
 
