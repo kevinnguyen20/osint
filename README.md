@@ -318,6 +318,8 @@ wget [option]... [URL]
 
 ### Verkehrsmitteln
 
+#### Land
+
 | Name | Link | Bemerkungen |
 | --- | --- | --- |
 | **Landfahrzeuge** |
@@ -351,14 +353,23 @@ wget [option]... [URL]
 | | https://bahn.expert | Fahrplandaten, Statistiken, Streckenanalysen |
 | Trainspottingmaps.com | https://www.trainspotting-maps.com |
 | Drehscheibe Online | 
-| |
+
+#### Wasser
+
+| Name | Link | Bemerkungen |
+| --- | --- | --- |
 | **Wasserfahrzeuge** |
 | Equasis | https://www.equasis.org | Register für Schiffsdaten |
 | MarineTraffic | https://marinetraffic.com | Echtzeit-Karte, historische Routen, Hafenstatistiken |
 | VesselFinder | https://www.vesselfinder.com | Alternative zu MarineTraffic |
 | Crew-Data | https://crewdata.com | Besatzungsinformationen |
 | Cerulean | https://cerulean.skytruth.org | Erkennung von Schiffsemissionen, Ölverschmutzungen, verdächtige Aktivitäten |
-| |
+
+
+#### Luft
+
+| Name | Link | Bemerkungen |
+| --- | --- | --- |
 | **Flughäfen** |
 | Airport Codes | https://airportcodes.aero | Weltweiter Katalog gängiger Flughafencodes, Übersicht zu internationalen Verkehrflughäfen |
 | Airports | https://www.airportprofile.com | Informationen zu Flughäfen, Standortdaten und Codes |
