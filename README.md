@@ -417,5 +417,31 @@ wget [option]... [URL]
 - ICAO (International Civil Aviation Organization) Adresse: einmalig zugewiesener Hexadezimalcode
 - ADS-B (Automatic Dependent Surveillance Broadcast): Mode-S-Transpondern mit Positions- und Identifikationsdaten in Echtzeit
 
+### SOCMINT
+
+| Name | Link | Bemerkungen |
+| --- | --- | --- |
+| **Vorbereitung** |
+| Nomad Atlas | https://atlas.nomic.ai/data/hivemind | Datensätze zu sozialen Netzwerken |
+| Fake Name Generator | https:/de.fakenamegenerator.com/genrandom-gr-gr.php | Zusammenstellung einer zufälligen Identität |
+| FauxID | https://fauxid.com | Alternative zu Fake Name Generator mit umfangreichere Profildaten |
+| This Person Does Not Exist | https://thispersondoesnotexist.com | Generiertes Profilbild |
+| Generated Photos | https://generated.photos |
+| Artbreeder | https://www.artbreeder.com |
+| |
+| **Usernames** |
+| WhatsMyName | https://whatsmyname.app |
+| Knowem | https://knowem.com.au |
+| Namechk | https://namechk.com |
+| Namecheck | https://www.namecheck.com |
+| Instant Username Search | https://instantusername.com |
+| IDCrawl | https://www.idcrawl.com/user-name-search |
+| Sherlock | https://github.com/sherlock-project/sherlock | Automtisierte Suchläufe aus der Kommandozeile |
+| Maigret | https://github.com/soxoj/maigret | Mächtiges Tool zur Username-Suche, Accountdetails, rekursive Suche |
+| Blackbird | https://github.com/p1ngul1n0/blackbird | Username und E-Mail-Adressen, KI-Profiling-Modus |
+| **E-Mail** |
+| Epieos | https://epieos.com |
+| Holehe | https://github.com/megadose/holehe |
+| HaveIBeenPwned | https://haveibeenpwned.com |
 
 ## Notizen
