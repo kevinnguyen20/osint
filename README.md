@@ -359,11 +359,19 @@ wget [option]... [URL]
 | Crew-Data | https://crewdata.com | Besatzungsinformationen |
 | Cerulean | https://cerulean.skytruth.org | Erkennung von Schiffsemissionen, Ölverschmutzungen, verdächtige Aktivitäten |
 | |
-| **Luftfahrzeuge** |
+| **Flughäfen** |
 | Airport Codes | https://airportcodes.aero | Weltweiter Katalog gängiger Flughafencodes, Übersicht zu internationalen Verkehrflughäfen |
 | Airports | https://www.airportprofile.com | Informationen zu Flughäfen, Standortdaten und Codes |
 | openairportmap.com | https://www.openairportmap.org | Interaktive Karte mit Flughäfen |
 | OurAirPorts | https://ourairports.com | Suchen von Flughäfen nach Land, Region, Code sowie Zusatzinformationen wie Ansprechpartner oder Frequenzen |
+| |
+| **Flugzeuge** |
+| FlightRadar24 | https://www.flightradar24.com | Karte mit Live-Daten zu Flugrouten, Abflugzeiten, Flugzeugkennzeichen |
+| FlightAware | https://www.flightaware.com |
+| ADS-B Exchange | https://globe.adsbexchange.com | Militärische Flugzeuge, Drohnen, verschleierte Flüge |
+| RadarBox | https://www.radarbox.com | 
+| OpenSky Network | https://map.opensky-network.org | Leistungsfähige Plattform für Luftverkehr-OSINT, Echtzeit-Tracking, Filteroptionen, Wetterintegration, technische Metadaten |
+| AviationDB | https://aviationdb.com | Detaillierte Informationen zu Flugzeugeigentümern, Registrierungshistorien, technische Spezifikationen und Betreiberstrukturen |
 
 #### Notizen
 
@@ -381,6 +389,10 @@ wget [option]... [URL]
   - Kann sich ändern bei Flaggenwechsel oder Ersetzung der Kommunikationsausrüstung
 - IMO (Internation Maritime Organization Nummer: Dauerhaft mit Schiff verbunden
   - Präfix IMO sowie siebenstellige Zahl
+- Tail Number oder Registrierungsnummer: Kfz-Kennzeichen für zivile Flugzeuge
+  - Veränderbar bei Besitz- oder Länderwechsel
+- ICAO (International Civil Aviation Organization) Adresse: einmalig zugewiesener Hexadezimalcode
+- ADS-B (Automatic Dependent Surveillance Broadcast): Mode-S-Transpondern mit Positions- und Identifikationsdaten in Echtzeit
 
 
 ## Notizen
