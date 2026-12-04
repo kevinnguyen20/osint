@@ -444,4 +444,16 @@ wget [option]... [URL]
 | Holehe | https://github.com/megadose/holehe |
 | HaveIBeenPwned | https://haveibeenpwned.com |
 
+#### Facebook
+
+| Name | Link | Bemerkungen |
+| --- | --- | --- |
+| **Profilidentifikation** |
+| | https://haveibeenzuckered.com | Telefonnummer in Facebook-Leak |
+| |
+| **Passwort-Reset** |
+| | https://www.facebook.com/login/identify |
+
+
+
 ## Notizen
