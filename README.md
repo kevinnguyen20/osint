@@ -487,4 +487,25 @@ wget [option]... [URL]
 | OldTweetDeck | https://oldtweetdeck.net |
 | Find Twitter ID | https://commentpicker.com/twitter.php |
 
+#### TikTok
+
+| Name | Link | Bemerkungen |
+| --- | --- | --- |
+| **Tools** |
+| MaveKite | https://mavekite.com |
+| TikTok Hashtag Analysis Toolset | https://github.com/bellingcat/tiktok-hashtag-analysis | Oder auch mit `pip`: `pip install tiktok-hashtag-analysis` |
+| tiktoklive_monitor | https://github.com/PieterVanBoheemen/tiktoklive_monitor | Automatische Erkennung von Start von Streams und sofortige Aufzeichnung inkl. relevante Metadaten, Kommentare, Likes |
+| |
+| **Video-Download** |
+| SnapTik | https://snaptik.app | Entfernt Wasserzeichen |
+| SSSTik | https://ssstik.io |
+| tik-spyder | https://github.com/estebanpdl/tik-spyder | Für thematische Recherchen: Suchen von passenden TikToks, Download per `yt-dlp`, Speichern der Daten in SQLite-Datenbank/Export per CSV |
+
+#### Notizen
+
+- Social Graph vs. Interest Graph
+  - Verbreitung der Inhalte weniger an persönliche Beziehungen
+  - Sondern an individuelle Interessen/Interaktionsverhalten, Relevanz bestimmter Themen, Hashtags oder Trends
+  - Soziale Beziehungen weniger sichtbar
+
 ## Notizen
