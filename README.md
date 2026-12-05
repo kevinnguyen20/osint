@@ -478,4 +478,13 @@ wget [option]... [URL]
 | Instaloader | https://github.com/instaloader/instaloader |
 | IG Follower Export Tool | https://chromewebstore.google.com/detail/ig-follower-export-tool-i/ncmdkkkbcmjiicgjfakjoigklahnnbih | Browser-Plug-in |
 
+#### X (Twitter)
+
+| Name | Link | Bemerkungen |
+| --- | --- | --- |
+| **Recherche** |
+| | https://x.com/search-advanced | Erweiterte Suche |
+| OldTweetDeck | https://oldtweetdeck.net |
+| Find Twitter ID | https://commentpicker.com/twitter.php |
+
 ## Notizen
