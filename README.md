@@ -601,6 +601,9 @@ wget [option]... [URL]
 | **Strava** |
 | | https://strava.com |
 | Strava Heatmap | https://www.strava.com/maps/global-heatmap |
+| GPX Studio | https://gpx.studio | Erstellung von Fake Runs |
+| GPXSee | https://www.gpxsee.org | Visualisierungstool |
+| Folium | https://python-visualization.github.io/folium
 
 #### Notizen
 
