@@ -501,6 +501,13 @@ wget [option]... [URL]
 | SSSTik | https://ssstik.io |
 | tik-spyder | https://github.com/estebanpdl/tik-spyder | Für thematische Recherchen: Suchen von passenden TikToks, Download per `yt-dlp`, Speichern der Daten in SQLite-Datenbank/Export per CSV |
 
+#### Snapchat
+
+| Name | Link | Bemerkungen |
+| --- | --- | --- |
+| **Recherche** |
+| SnapMap | https://map.snapchat.com |
+
 #### Notizen
 
 - Social Graph vs. Interest Graph
