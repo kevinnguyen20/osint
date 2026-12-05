@@ -453,6 +453,10 @@ wget [option]... [URL]
 | |
 | **Passwort-Reset** |
 | | https://www.facebook.com/login/identify |
+| **Facebook-URL-Suche** |
+| Graph Tips | https://graph.tips |
+| Who posted what? | https://whopostedwhat.com |
+
 
 
 
