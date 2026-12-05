@@ -526,7 +526,7 @@ wget [option]... [URL]
 | | mastodon.social |
 | instances.social | https://instances.social |
 | Fediverse Observer | https://fediverse.observer |
-| Fediverse near me | https://umap.openstreetmap.fr/en/map/fediverse-near-me-828094 |
+| Fediverse near me | https://umap.openstreetmap.fr/en/map/fediverse-near-me_828094 |
 | **Tools** |
 | OSoMe Mastodon Search | https://osome.iu.edu/tools/mastodon | Analyse von Beiträgen, Accounts, Hashtag-Metadatan und Instanzen |
 
