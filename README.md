@@ -508,6 +508,28 @@ wget [option]... [URL]
 | **Recherche** |
 | SnapMap | https://map.snapchat.com |
 
+#### BlueSky
+
+| Name | Link | Bemerkungen |
+| --- | --- | --- |
+| **Recherche** |
+| | https://romiojoseph.github.io/blesky/advanced-search |
+| | https://deck.blue |
+| | https://skyfeed.app |
+| | https://clearsky.app |
+
+#### Mastodon
+
+| Name | Link | Bemerkungen |
+| --- | --- | --- |
+| **Recherche** |
+| | mastodon.social |
+| instances.social | https://instances.social |
+| Fediverse Observer | https://fediverse.observer |
+| Fediverse near me | https://umap.openstreetmap.fr/en/map/fediverse-near-me-828094 |
+| **Tools** |
+| OSoMe Mastodon Search | https://osome.iu.edu/tools/mastodon | Analyse von Beiträgen, Accounts, Hashtag-Metadatan und Instanzen |
+
 #### Notizen
 
 - Social Graph vs. Interest Graph
