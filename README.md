@@ -633,10 +633,10 @@ wget [option]... [URL]
 | Name | Link | Bemerkungen |
 | --- | --- | --- |
 | **LinkedIn** |
-| | https://www.linkedin.com/search/results/people/?keywords=<forename>+<lastname> | Allgemeine Namensuche |
-| | https://www.linkedin.com/search/results/people/?firstName==<forename>&lastName==<lastname> | Exakte Namenssuche; zusätzliche Filter &company=<company>, &title=<position> oder &school=<school> |
-| | https://www.linkedin.com/school/<school-ID>/alumni | Alumni-Recherche |
-| | https://www.linkedin.com/groups/<group-ID>/members | Gruppensuche |
+| | https://www.linkedin.com/search/results/people/?keywords=<forename\>+<lastname\> | Allgemeine Namensuche |
+| | https://www.linkedin.com/search/results/people/?firstName==<forename\>\&lastName==<lastname\> | Exakte Namenssuche; zusätzliche Filter &company=<company>, &title=<position> oder &school=<school> |
+| | https://www.linkedin.com/school/<school-ID\>/alumni | Alumni-Recherche |
+| | https://www.linkedin.com/groups/<group-ID\>/members | Gruppensuche |
 
 #### Notizen
 
