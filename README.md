@@ -637,6 +637,12 @@ wget [option]... [URL]
 | | https://www.linkedin.com/search/results/people/?firstName==<forename\>\&lastName==<lastname\> | Exakte Namenssuche; zusätzliche Filter &company=<company>, &title=<position> oder &school=<school> |
 | | https://www.linkedin.com/school/<school-ID\>/alumni | Alumni-Recherche |
 | | https://www.linkedin.com/groups/<group-ID\>/members | Gruppensuche |
+| Lusha | https://www.lusha.com | Aktuelle Kontaktdaten wie E-Mail-Adressen und Telefonnummern von Unternehmen und Einzelpersonen |
+| VoilaRobert | https://www.voilanorbert.com | Suche und Verifzierung von geschäftlichen E-Mail-Adressen |
+| FindThatLead | https://findthatlead.com |
+| |
+| **XING** |
+| | https://wwww.xing.com/people | Personensuche im Mitgliederverzeichnis |
 
 #### Notizen
 
