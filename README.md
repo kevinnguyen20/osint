@@ -530,6 +530,38 @@ wget [option]... [URL]
 | **Tools** |
 | OSoMe Mastodon Search | https://osome.iu.edu/tools/mastodon | Analyse von Beiträgen, Accounts, Hashtag-Metadatan und Instanzen |
 
+#### Truth Social
+
+| Name | Link | Bemerkungen |
+| --- | --- | --- |
+| **Recherche** |
+| | https://truthsocial.com/api/v1/accounts/lookup?acct<account_name> |
+| |
+| **Truthbrush** |
+| Truthbrush | https://github.com/stanfordio/truthbrush |
+
+#### BeReal
+
+| Name | Link | Bemerkungen |
+| --- | --- | --- |
+| **Recherche** |
+| | https://bereal.com |
+
+#### Messenger
+
+| Name | Link | Bemerkungen |
+| --- | --- | --- |
+| **WhatsApp** |
+| WhatsThat | https://github.com/makrai/whatsthat | Analyse-Tool für Gruppenchat (Chrome-Erweiterung) |
+| WA Watcher | https://watools.io | Überwachung von Online-Verhalten in Echtzeit (wann/wie lange online) mit Historie
+| |
+| **Signal** |
+| Signal | https://signal.org/download |
+| |
+| **Telegram** |
+| Fragment | https://fragment.com | Anonyme Rufnummer |
+| | https://ton.org | Bezahlung mit Kryptowährung Toncoin (TON)
+
 #### Notizen
 
 - Social Graph vs. Interest Graph
