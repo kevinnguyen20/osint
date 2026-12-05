@@ -562,6 +562,29 @@ wget [option]... [URL]
 | Fragment | https://fragment.com | Anonyme Rufnummer |
 | | https://ton.org | Bezahlung mit Kryptowährung Toncoin (TON)
 
+#### Video-Plattformen
+
+| Name | Link | Bemerkungen |
+| --- | --- | --- |
+| **YouTube** |
+| YouTube Comment Search | https://addons.mozilla.org/de/firefox/addon/youtube-comment-search | Plug-in zum Durchsuchen von Kommentaren |
+| YCS | https://addons.mozilla.org/de/firefox/addon/ycs oder https://chromewebstore.google.com/detail/ycs-youtube-comment-searc/pmfhcilikeembgbiadjiojgfgcfbcoaa | Größerer Funktionsumfang, komplexere Suche möglich |
+| MW Metadata | https://mattw.io/youtube-metadata | Anzeigen von Vorschaubildern, exakter Veröffentlichungszeitpunkt, verwendeter Sprache, Video-ID, statistischen Kennzahlen (Aufrufe, Kommentare, Likes), geografischen Informationen, Livestreams, Archiven (gelöschte/private Videos), Kanalinformationen |
+| yt-dlp | https://github.com/yt-dlp/yt-dlp |
+| |
+| **Twitch** |
+| Twitchtracker | https://twitchtracker.com |
+| Twitch Insights | https://twitchinsights.net |
+| Streamcharts | https://streamcharts.com/tools/convert-username | Umwandlung von Channel-ID in Benutzername und umgekehrt |
+| | https://www.twitchmetrics.net | Detaillierte Analyse zu Streams, Kanälen und Kategorien |
+| | https://untwitch.com | Speichern von Streams |
+| Twitch Recover | https://github.com/TwitchRecover/TwitchRecover | Aufspüren gelöschter Streams |
+| Sully Gnome | https://sullygnome.com | Langzeittrends, Entwicklung von Communitys |
+| Chatty | https://chatty.github.io | Auswertung von Twitch-Chats |
+| | https://tools.2807.eu | Auswertung von Twitch-Daten
+| | https://twitch-tools.rootonline.de |
+
+
 #### Notizen
 
 - Social Graph vs. Interest Graph
