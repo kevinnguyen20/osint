@@ -581,9 +581,26 @@ wget [option]... [URL]
 | Twitch Recover | https://github.com/TwitchRecover/TwitchRecover | Aufspüren gelöschter Streams |
 | Sully Gnome | https://sullygnome.com | Langzeittrends, Entwicklung von Communitys |
 | Chatty | https://chatty.github.io | Auswertung von Twitch-Chats |
-| | https://tools.2807.eu | Auswertung von Twitch-Daten
+| | https://tools.2807.eu | Auswertung von Twitch-Daten | 
 | | https://twitch-tools.rootonline.de |
 
+#### Dating-Plattformen
+
+| Name | Link | Bemerkungen |
+| --- | --- | --- |
+| **Tinder** |
+| | https://tinder.com |
+| |
+| **Lovoo** |
+| | https://www.lovoo.com |
+
+#### Fitness-Apps
+
+| Name | Link | Bemerkungen |
+| --- | --- | --- |
+| **Strava** |
+| | https://strava.com |
+| Strava Heatmap | https://www.strava.com/maps/global-heatmap |
 
 #### Notizen
 
