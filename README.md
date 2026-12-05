@@ -439,6 +439,7 @@ wget [option]... [URL]
 | Sherlock | https://github.com/sherlock-project/sherlock | Automtisierte Suchläufe aus der Kommandozeile |
 | Maigret | https://github.com/soxoj/maigret | Mächtiges Tool zur Username-Suche, Accountdetails, rekursive Suche |
 | Blackbird | https://github.com/p1ngul1n0/blackbird | Username und E-Mail-Adressen, KI-Profiling-Modus |
+| |
 | **E-Mail** |
 | Epieos | https://epieos.com |
 | Holehe | https://github.com/megadose/holehe |
@@ -453,9 +454,11 @@ wget [option]... [URL]
 | |
 | **Passwort-Reset** |
 | | https://www.facebook.com/login/identify |
+| |
 | **Facebook-URL-Suche** |
 | Graph Tips | https://graph.tips |
 | Who posted what? | https://whopostedwhat.com |
+| |
 | **Ads Library** |
 | Ads Library | https://www.facebook.com/ads/library |
 
@@ -466,7 +469,13 @@ wget [option]... [URL]
 | **Benutzer-ID** |
 | Comment Picker | https://commentpicker.com/instagram-user-id.php oder https://commentpicker.com/instagram-username.php | Erster Link: Ermittlung der Benutzer-ID, zweiter Link: Umwandlung der Benutzer-ID in Instagram-Benutzername |
 | Skweezer Find Instagram User ID | https://skweezer.net/find-instagram-user-id |
+| |
 | **Story** |
 | StorySaver | https://www.storysaver.net |
+| |
+| **Instagram-Recherchen** |
+| Osintgram | https://github.com/Datalux/Osintgram |
+| Instaloader | https://github.com/instaloader/instaloader |
+| IG Follower Export Tool | https://chromewebstore.google.com/detail/ig-follower-export-tool-i/kicgclkbiilobmccmmidfghnijgfamdb | Browser-Plug-in |
 
 ## Notizen
