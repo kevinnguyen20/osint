@@ -621,6 +621,23 @@ wget [option]... [URL]
 | | https://phihag.de/chess-tools/chesscom-id | Umwandlung von ID in Nutzername |
 | | https://www.chess.com/callback/user/games?userId=<ID> | Abfragen von Spielen zu einem Account |
 
+#### GitHub
+
+| Name | Link | Bemerkungen |
+| --- | --- | --- |
+| **Recherche** |
+| OctoSuite | https://github.com/bellingcat/octosuite |
+
+#### Business-Netzwerke
+
+| Name | Link | Bemerkungen |
+| --- | --- | --- |
+| **LinkedIn** |
+| | https://www.linkedin.com/search/results/people/?keywords=<forename>+<lastname> | Allgemeine Namensuche |
+| | https://www.linkedin.com/search/results/people/?firstName==<forename>&lastName==<lastname> | Exakte Namenssuche; zusätzliche Filter &company=<company>, &title=<position> oder &school=<school> |
+| | https://www.linkedin.com/school/<school-ID>/alumni | Alumni-Recherche |
+| | https://www.linkedin.com/groups/<group-ID>/members | Gruppensuche |
+
 #### Notizen
 
 - Social Graph vs. Interest Graph
