@@ -476,6 +476,6 @@ wget [option]... [URL]
 | **Instagram-Recherchen** |
 | Osintgram | https://github.com/Datalux/Osintgram |
 | Instaloader | https://github.com/instaloader/instaloader |
-| IG Follower Export Tool | https://chromewebstore.google.com/detail/ig-follower-export-tool-i/kicgclkbiilobmccmmidfghnijgfamdb | Browser-Plug-in |
+| IG Follower Export Tool | https://chromewebstore.google.com/detail/ig-follower-export-tool-i/ncmdkkkbcmjiicgjfakjoigklahnnbih | Browser-Plug-in |
 
 ## Notizen
