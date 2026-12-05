@@ -644,6 +644,38 @@ wget [option]... [URL]
 | **XING** |
 | | https://wwww.xing.com/people | Personensuche im Mitgliederverzeichnis |
 
+#### Weitere soziale Netzwerke
+
+| Name | Link | Bemerkungen |
+| --- | --- | --- |
+| **Vkontakte** (VK) |
+| Search4faces | https://search4faces.com |
+| 220vk.com | https://220vk.com | Rekonstruktion von Freundeslisten, Entwicklung und Historie eines Profils |
+| VK.watch | https://vk.watch/en | Kostenpflichtiges Tool, erweiterte Analysefunktionen für VK-Profile |
+| |
+| **nebenan.de** |
+| | https://www.nebenan.de |
+
+#### Soziale Netzwerkanalyse
+
+- Graphentheoretische Begriffe
+  - Netzwerk
+  - Knoten (Nodes)
+  - Kanten (Edges)
+- Metriken
+  - Gewicht (Weight)
+  - Zentralität (Centrality)
+    - Gradzentralität (Degree Centrality)
+    - Zwischenzentralität (Betweenness Centrality)
+    - Nähezentralität (Closeness Centrality)
+  - Cliqueanalyse (Cluster)
+  - Dichte (Density)
+
+| Name | Link | Bemerkungen |
+| --- | --- | --- |
+| Maltego | https://www.maltego.com | Professionelle Plattform, beachtlicher Funktionsumfang |
+| Gephi | https://gephi.org | Visualisierung von großen Datenmengen |
+
 #### Notizen
 
 - Social Graph vs. Interest Graph
