@@ -603,7 +603,23 @@ wget [option]... [URL]
 | Strava Heatmap | https://www.strava.com/maps/global-heatmap |
 | GPX Studio | https://gpx.studio | Erstellung von Fake Runs |
 | GPXSee | https://www.gpxsee.org | Visualisierungstool |
-| Folium | https://python-visualization.github.io/folium
+| Folium | https://python-visualization.github.io/folium |
+
+#### Gaming-Plattformen
+
+| Name | Link | Bemerkungen |
+| --- | --- | --- |
+| **Steam** |
+| | https://steamcommunity.com/search/users | Benutzersucher |
+| | https://steamcommunity.com/search/groups | Gruppensuche |
+| | https://steamcommunity.com/search/discussions | Diskussionsforumsuche |
+| |
+| **chess.com** |
+| | https://www.chess.com/members/<username> |
+| | https://api.chess.com/pub/player/<username> |
+| | https://www.chess.com/friends | Suche nach Accounts |
+| | https://phihag.de/chess-tools/chesscom-id | Umwandlung von ID in Nutzername |
+| | https://www.chess.com/callback/user/games?userId=<ID> | Abfragen von Spielen zu einem Account |
 
 #### Notizen
 
