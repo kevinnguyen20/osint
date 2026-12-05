@@ -456,8 +456,17 @@ wget [option]... [URL]
 | **Facebook-URL-Suche** |
 | Graph Tips | https://graph.tips |
 | Who posted what? | https://whopostedwhat.com |
+| **Ads Library** |
+| Ads Library | https://www.facebook.com/ads/library |
 
+#### Instagram
 
-
+| Name | Link | Bemerkungen |
+| --- | --- | --- |
+| **Benutzer-ID** |
+| Comment Picker | https://commentpicker.com/instagram-user-id.php oder https://commentpicker.com/instagram-username.php | Erster Link: Ermittlung der Benutzer-ID, zweiter Link: Umwandlung der Benutzer-ID in Instagram-Benutzername |
+| Skweezer Find Instagram User ID | https://skweezer.net/find-instagram-user-id |
+| **Story** |
+| StorySaver | https://www.storysaver.net |
 
 ## Notizen
