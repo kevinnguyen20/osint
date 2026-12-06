@@ -702,6 +702,13 @@ wget [option]... [URL]
 | `whois <domain>` |
 | hunter.io | https://hunter.io | Kostenpflichtiger Dienst, Extrahierung und Zuordnung von E-Mail-Adressen |
 | theHarvester | https://github.com/laramies/theHarvester | Automatisierte Suche nach E-Mail-Adressen |
+| |
+| **HTTP(S)** |
+| | https://wiki.selfhtml.org/wiki/HTTP/Statuscodes | HTTP-Statuscodes |
+| |
+| **Web-Technologien** |
+| | https://htmlreference.io | Detaillierte Referenz der HTML-Elemente |
+| | https://tools.myosint.training | Sammling OSINT-spezifischer Bookmarklets (JavaScript-Programme, gespeichert als Browser-Lesezeichen) |
 
 
 ## Notizen
