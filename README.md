@@ -687,7 +687,7 @@ wget [option]... [URL]
 
 | Name | Link | Bemerkungen |
 | --- | --- | --- |
-| **IP-Adresse** |
+| **IP-Adressen** |
 | `ping` |
 | `traceroute` |
 | | https://ipinfo.io |
@@ -696,5 +696,12 @@ wget [option]... [URL]
 | Censys | https://censys.io | Alternative zu Shodan |
 | ZoomEye | https://www.zoomeye.ai | Alternative zu Shodan |
 | |
+| **Domains** |
+| `dig` | | Beispiele: `dig google.de A`, `dig google.de NS` oder Reverse Look-up mit `dig -x 172.123.32.234` |
+| `curl --head <URL>` |
+| `whois <domain>` |
+| hunter.io | https://hunter.io | Kostenpflichtiger Dienst, Extrahierung und Zuordnung von E-Mail-Adressen |
+| theHarvester | https://github.com/laramies/theHarvester | Automatisierte Suche nach E-Mail-Adressen |
+
 
 ## Notizen
