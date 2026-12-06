@@ -709,6 +709,12 @@ wget [option]... [URL]
 | **Web-Technologien** |
 | | https://htmlreference.io | Detaillierte Referenz der HTML-Elemente |
 | | https://tools.myosint.training | Sammling OSINT-spezifischer Bookmarklets (JavaScript-Programme, gespeichert als Browser-Lesezeichen) |
+| |
+| **URLs** |
+| unfurl | https://dfir.blog/unfurl |
+| unshorten.it | https://unshorten.it | Entschlüsselung verkürzter URLs, Sichtbarmachen der Originaladresse |
+| GrayhatWarfare Shortener Search | https://shorteners.grayhatwarfare.com/shorteners | Durchsucht URL-Shortener wie TinyURl oder bit.ly |
+| Backlink Checker | https://ahrefs.com/backlink-checker | Umfangreiches SEO-Tool zur Untersuchung von Backlinks und Linkprofilen einer Domain/URL |
 
 
 ## Notizen
