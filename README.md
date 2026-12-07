@@ -732,7 +732,11 @@ wget [option]... [URL]
 | Whoxy | https://whoxy.com |
 | DNSTwist | https://dnstwist.it | Domainsuche mit potentiellen Tippfehlern (Typo-Squatting) inkl. Varianten |
 | | https://urlscan.io | Analyse nicht indexierter/weniger bekannter Domains, Log-in notwendig |
-
+| |
+| **Netzwerkdaten** |
+| Host.io | https://host.io | Umfangreiche Such-/Filtermöglichkeiten zu  IP-Adressen, Domains, Subdomains, Whois-/SSL-Daten |
+| Digger.tools | https://digger.tools | Recherche von Domain-, IP- und Hosting-Informationen inkl. Reverse-DNS und Subdomain |
+| DNSDumper | https://dnsdumpster.com | Visualisierung von DNS-Records, Hosts und Subdomains | 
 
 
 ## Notizen
