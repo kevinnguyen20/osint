@@ -759,7 +759,13 @@ wget [option]... [URL]
 | Carbon14 | https://github.com/Lazza/Carbon14 | Alternative wie oben mit Zeitstempel von Bildern |
 | | https://openphish.com | Bereitstellung bekannter Phishing-Domains |
 | FOCA | https://github.com/ElevenPaths/FOCA | Untersuchung von Metadatan in Dokumenten und Webseiten |
-
+| |
+| **Verhalten und Traffic** |
+| VirusTotal | https://www.virustotal.com | Überprüfung von Dateien und URLs mit Antivirenprogrammen |
+| Joe's Sandbox | http://joesandbox.com |
+| Hybrid Analysis | https://www.hybrid-analysis.com |
+| Ahrefs | https://ahrefs.com/traffic-checker | Analyse des Web-Traffic, monatlichen Besucherzahlen, Herkunftsländer der Besucher, wichtige Keywords |
+| SE Ranking | https://seranking.com/website-traffic-checker.html | Alternative zu Ahrefs |
 
 
 #### Notizen
