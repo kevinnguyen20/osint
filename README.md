@@ -716,7 +716,7 @@ wget [option]... [URL]
 | GrayhatWarfare Shortener Search | https://shorteners.grayhatwarfare.com/shorteners | Durchsucht URL-Shortener wie TinyURl oder bit.ly |
 | Backlink Checker | https://ahrefs.com/backlink-checker | Umfangreiches SEO-Tool zur Untersuchung von Backlinks und Linkprofilen einer Domain/URL |
 
-### Recherche zu Webseiten
+#### Recherche zu Webseiten
 
 1. Domaininformationen
 2. Infrastruktur/Technische Umsetzung
@@ -767,11 +767,22 @@ wget [option]... [URL]
 | Ahrefs | https://ahrefs.com/traffic-checker | Analyse des Web-Traffic, monatlichen Besucherzahlen, Herkunftsländer der Besucher, wichtige Keywords |
 | SE Ranking | https://seranking.com/website-traffic-checker.html | Alternative zu Ahrefs |
 
+#### Webarchive
+
+| Name | Link | Bemerkungen |
+| --- | --- | --- |
+| Wayback Machine | https://web.archive.org | Umfangreiches Archiv mit historischen Webseiten-Snapshots |
+| Intelligence X (IntelX) | https://intelx.io | Betrachtung von historischen Webseiten mit Suchstring in Domain, Verlinkung oder Teil einer E-Mail-Adresse |
+
+#### Drahtlose Netzwerke
+
+| Name | Link | Bemerkungen |
+| --- | --- | --- |
+| Wigle.net | https://wigle.net | Interaktive Weltkarte von WLAN-Accesspoints, Mobilfunkmasten und Bluetooth-Geräten
 
 #### Notizen
 
 - Technischer Fingerabdruck: Charakteristische Zusammenstellung von Merkmalen einer Webseite/Servers/Endgeräts
   - Erlaubt eindeutige Identifizierung oder starke Charakterisierung
-
 
 ## Notizen
