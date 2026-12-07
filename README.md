@@ -716,5 +716,23 @@ wget [option]... [URL]
 | GrayhatWarfare Shortener Search | https://shorteners.grayhatwarfare.com/shorteners | Durchsucht URL-Shortener wie TinyURl oder bit.ly |
 | Backlink Checker | https://ahrefs.com/backlink-checker | Umfangreiches SEO-Tool zur Untersuchung von Backlinks und Linkprofilen einer Domain/URL |
 
+#### Recherche zu Webseiten
+
+1. Domaininformationen
+2. Infrastruktur/Technische Umsetzung
+3. Inhaltsanalyse
+4. Verbindungen/Verweise
+5. Verhalten/Reputation
+
+| Name | Link | Bemerkungen |
+| --- | --- | --- |
+| **Domains** |
+| `nslookup` (Windows) oder `dig` (Linux/macOS) | | Zuordnung einer IP-Adresse zu einem Domainnamen |
+| | https://searchdns.netcraft.com |
+| Whoxy | https://whoxy.com |
+| DNSTwist | https://dnstwist.it | Domainsuche mit potentiellen Tippfehlern (Typo-Squatting) inkl. Varianten |
+| | https://urlscan.io | Analyse nicht indexierter/weniger bekannter Domains, Log-in notwendig |
+
+
 
 ## Notizen
