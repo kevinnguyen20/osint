@@ -736,7 +736,8 @@ wget [option]... [URL]
 | **Netzwerkdaten** |
 | Host.io | https://host.io | Umfangreiche Such-/Filtermöglichkeiten zu  IP-Adressen, Domains, Subdomains, Whois-/SSL-Daten |
 | Digger.tools | https://digger.tools | Recherche von Domain-, IP- und Hosting-Informationen inkl. Reverse-DNS und Subdomain |
-| DNSDumper | https://dnsdumpster.com | Visualisierung von DNS-Records, Hosts und Subdomains | 
+| DNSDumper | https://dnsdumpster.com | Visualisierung von DNS-Records, Hosts und Subdomains |
+| Shodan | https://beta.shodan.io/domain/<domain\> |
 
 
 ## Notizen
