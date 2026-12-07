@@ -716,7 +716,7 @@ wget [option]... [URL]
 | GrayhatWarfare Shortener Search | https://shorteners.grayhatwarfare.com/shorteners | Durchsucht URL-Shortener wie TinyURl oder bit.ly |
 | Backlink Checker | https://ahrefs.com/backlink-checker | Umfangreiches SEO-Tool zur Untersuchung von Backlinks und Linkprofilen einer Domain/URL |
 
-#### Recherche zu Webseiten
+### Recherche zu Webseiten
 
 1. Domaininformationen
 2. Infrastruktur/Technische Umsetzung
@@ -738,6 +738,34 @@ wget [option]... [URL]
 | Digger.tools | https://digger.tools | Recherche von Domain-, IP- und Hosting-Informationen inkl. Reverse-DNS und Subdomain |
 | DNSDumper | https://dnsdumpster.com | Visualisierung von DNS-Records, Hosts und Subdomains |
 | Shodan | https://beta.shodan.io/domain/<domain\> |
+| |
+| **Zertifikate** |
+| crt.sh | https://crt.sh | Öffentlich zugängliche Datenbank mit Einträgen der *Certificate Transparency*, Anzeigen von Zertifikaten für eine bestimmte Domain, ebenso wie Shodan und Digger.tools |
+| CertStream | https://certstream.calidog.io | Auswertung von CT-Logs
+| |
+| **Technischer Fingerabdruck** |
+| Netcraft | https://sitereport.netcraft.com | Übersicht eingesetzter Technologien (z.B. Serverbetriebssystem, Webservertyp, Hosting-Provider, ...)
+| What CMS | https://whatcms.org | Auskunft über verwendete CMS |
+| NerdyData | https://www.nerdydata.com/reports/new |
+| |
+| **Source Code** |
+| PublicWWW | https://publicwww.com | Untersuchung von Webseiten-Quelltext
+| Schema.org | https://validator.schema.org |
+| |
+| **Inhalte** |
+| BuiltWith | https://builtwith.com |
+| Favicon Hash Generator | https://favicon-hash.kmsec.uk |
+| | https://tools.verify-emailaddress.io/Apps/Domain-Age-Checker | Überprüfung des Alters einer Domain |
+| Carbon14 | https://github.com/Lazza/Carbon14 | Alternative wie oben mit Zeitstempel von Bildern |
+| | https://openphish.com | Bereitstellung bekannter Phishing-Domains |
+| FOCA | https://github.com/ElevenPaths/FOCA | Untersuchung von Metadatan in Dokumenten und Webseiten |
+
+
+
+#### Notizen
+
+- Technischer Fingerabdruck: Charakteristische Zusammenstellung von Merkmalen einer Webseite/Servers/Endgeräts
+  - Erlaubt eindeutige Identifizierung oder starke Charakterisierung
 
 
 ## Notizen
