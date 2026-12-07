@@ -778,7 +778,15 @@ wget [option]... [URL]
 
 | Name | Link | Bemerkungen |
 | --- | --- | --- |
-| Wigle.net | https://wigle.net | Interaktive Weltkarte von WLAN-Accesspoints, Mobilfunkmasten und Bluetooth-Geräten
+| Wigle.net | https://wigle.net | Interaktive Weltkarte von WLAN-Accesspoints, Mobilfunkmasten und Bluetooth-Geräten |
+
+#### Web Scraping
+
+| Name | Link | Bemerkungen |
+| --- | --- | --- |
+| Instant Data Scraper | https://chromewebstore.google.com/detail/instant-data-scraper/ofaokhiedipichpaobibbnahnkdoiiah |
+| UI Vision | https://ui.vision | Kombination von Scraping mit Prozessautomatisierung und Unterstützung komplexer Benutzerinteraktionen |
+| Webscraper.io | https://webscraper.io |
 
 #### Notizen
 
